@@ -1,0 +1,92 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// WAVE
+//
+
+IDW_BANGBANG            WAVE    DISCARDABLE     "bangbang.wav"
+IDW_AIRPLANE            WAVE    DISCARDABLE     "Airplane.wav"
+IDW_MUSIC               WAVE    DISCARDABLE     "music.wav"
+IDW_EXPLODE             WAVE    DISCARDABLE     "Explode.wav"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_AIRPLANE2           BITMAP  DISCARDABLE     "airplan2.bmp"
+IDB_AIRPLANE1           BITMAP  DISCARDABLE     "airplan1.bmp"
+IDB_AIRPLANE3           BITMAP  DISCARDABLE     "airplan3.bmp"
+IDB_AIRPLANE4           BITMAP  DISCARDABLE     "airplan4.bmp"
+IDB_AIRPLANE5           BITMAP  DISCARDABLE     "airplan5.bmp"
+IDB_AIRPLANE6           BITMAP  DISCARDABLE     "airplan6.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Cursor
+//
+
+IDC_TARGET              CURSOR  DISCARDABLE     "cursor1.cur"
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

@@ -1,0 +1,19 @@
+-----------------------------------
+
+	This is Nalfont exmaple.
+
+-----------------------------------
+The only file you should include is "nalfont.h".
+
+I've tested this on SUN only. Porting to your machine is your due.
+
+
+Bold characters
+
+	If you want more bold or less bold characters,
+	change "LineAttribute" in nalfont.c.
+
+
+More info
+
+	mail to chang@eecad.sogang.ac.kr

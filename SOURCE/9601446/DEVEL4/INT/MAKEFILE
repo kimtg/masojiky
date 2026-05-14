@@ -1,0 +1,33 @@
+..\rend386.lib: segment.obj 3dsupp.obj rendrep.obj intmathx.obj matrix.obj \
+		inttrig.obj intsplit.obj vdrinte.obj drvload.obj
+	del ..\rend386.lib
+	tlib ..\rend386.lib +segment +3dsupp +rendrep +intmathx +matrix +inttrig
+	tlib ..\rend386.lib +intsplit +vdrinte +drvload
+
+3dsupp.obj: 3dsupp.c 3dstruct.h ../include/intmath.h
+	tcc -c -ml 3dsupp
+
+rendrep.obj: rendrep.c 3dstruct.h ../include/intmath.h ../include/f3dkitd.h
+	tcc -c -ml rendrep
+
+segment.obj: segment.c 3dstruct.h ../include/intmath.h
+	tcc -c -ml segment
+
+intmathx.obj: intmathx.c 3dstruct.h
+	tcc -c -ml intmathx
+
+matrix.obj: matrix.c 3dstruct.h
+	tcc -c -ml matrix
+
+inttrig.obj: inttrig.c
+	tcc -c -ml inttrig
+
+intsplit.obj: intsplit.c ../include/splitdef.h ../include/splits.h
+	tcc -c -ml intsplit
+
+vdrinte.obj: vdrinte.asm
+	tcc -c -ml vdrinte.asm
+
+drvload.obj: drvload.c
+	tcc -c -ml drvload
+

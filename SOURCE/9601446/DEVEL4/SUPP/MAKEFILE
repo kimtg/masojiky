@@ -1,0 +1,28 @@
+..\supp.lib: tasks.obj splits.obj pointer.obj segio.obj plg.obj pcxmodey.obj \
+             mathinit.obj stereov.obj
+	del ..\supp.lib
+	tlib ..\supp +tasks +splits +pointer +segio +plg +pcxmodey +mathinit +stereov
+
+tasks.obj: tasks.c
+	tcc -c -ml tasks
+
+splits.obj: splits.c ../include/rend386.h ../include/intmath.h
+	tcc -c -ml splits
+
+pointer.obj: pointer.c ../include/pointer.h
+	tcc -c -ml pointer
+
+segio.obj: segio.c ../include/rend386.h ../include/plg.h ../include/segio.h
+	tcc -c -ml segio
+
+plg.obj: plg.c ../include/rend386.h ../include/plg.h
+	tcc -c -ml plg
+
+pcxmodey.obj: pcxmodey.c
+	tcc -c -ml pcxmodey
+
+mathinit.obj: mathinit.c ../include/rend386.h ../include/intmath.h
+	tcc -c -ml mathinit
+
+stereov.obj: stereov.c ../include/rend386.h ../include/intmath.h
+	tcc -c -ml stereov

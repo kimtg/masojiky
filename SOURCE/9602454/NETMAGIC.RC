@@ -1,0 +1,365 @@
+//Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""res\\netmagic.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "\r\n"
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "#include ""afxres.rc""  \011// Standard components\r\n"
+    "#include ""afxprint.rc""\011// printing/print preview resources\r\n"
+    "\0"
+END
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_BITMAP1             BITMAP  DISCARDABLE     "RES\\BITMAP2.BMP"
+ID_LSY_BITMAP           BITMAP  DISCARDABLE     "RES\\weather_.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MAINFRAME MENU PRELOAD DISCARDABLE 
+BEGIN
+    POPUP "화일[&F]"
+    BEGIN
+        MENUITEM "새창\tCtrl+N",                ID_FILE_NEW
+        MENUITEM "화일 열기...\tCtrl+O",        ID_FILE_OPEN
+        MENUITEM "위치 열기 \tCtrl+L",          ID_OPEN_LOCATION
+        MENUITEM SEPARATOR
+        MENUITEM "프린트\tCtrl+P",              ID_FILE_PRINT
+        MENUITEM "프린터 정보",                 ID_FILE_PRINT_PREVIEW
+        MENUITEM "프린터 설정",                 ID_FILE_PRINT_SETUP
+        MENUITEM SEPARATOR
+        MENUITEM "최근 화일",                   ID_FILE_MRU_FILE1, GRAYED
+        MENUITEM SEPARATOR
+        MENUITEM "종료",                        ID_APP_EXIT
+    END
+    POPUP "보기[&V]"
+    BEGIN
+        MENUITEM "툴바",                        ID_VIEW_TOOLBAR
+        MENUITEM "상태바",                      ID_VIEW_STATUS_BAR
+    END
+    POPUP "가기[&G]"
+    BEGIN
+        MENUITEM "뒤로",                        ID_GO_BACK
+        MENUITEM "앞으로",                      ID_GO_FORWARD
+        MENUITEM "홈",                          ID_GO_HOME
+        MENUITEM SEPARATOR
+        MENUITEM "멈추기",                      ID_GO_STOP
+    END
+    POPUP "책갈피[&B]"
+    BEGIN
+        MENUITEM "책갈피 지정 \tCtrl + A",      ID_BOOKMARKS_ADD
+    END
+    POPUP "도움말[H]"
+    BEGIN
+        MENUITEM "&Netmagic이란 ...",           ID_APP_ABOUT
+    END
+    POPUP "", INACTIVE
+    BEGIN
+        MENUITEM "ITEM0",                       ID_ITEM0, INACTIVE
+        MENUITEM "ITEM1",                       ID_ITEM1, INACTIVE
+        MENUITEM "ITEM2",                       ID_ITEM2, INACTIVE
+        MENUITEM "ITEM3",                       ID_ITEM3, INACTIVE
+        MENUITEM "ITEM4",                       ID_ITEM4, INACTIVE
+        MENUITEM "ITEM5",                       ID_ITEM5, INACTIVE
+        MENUITEM "ITEM6",                       ID_ITEM6, INACTIVE
+        MENUITEM "ITEM7",                       ID_ITEM7, INACTIVE
+        MENUITEM "ITEM8",                       ID_ITEM8, INACTIVE
+        MENUITEM "ITEM9",                       ID_ITEM9, INACTIVE
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+IDR_MAINFRAME ACCELERATORS PRELOAD MOVEABLE PURE 
+BEGIN
+    "A",            ID_BOOKMARKS_ADD,       VIRTKEY, CONTROL, NOINVERT
+    "B",            ID_BOOKMARKS_VIEW,      VIRTKEY, CONTROL, NOINVERT
+    "C",            ID_EDIT_COPY,           VIRTKEY, CONTROL, NOINVERT
+    "L",            ID_OPEN_LOCATION,       VIRTKEY, CONTROL, NOINVERT
+    "N",            ID_FILE_NEW,            VIRTKEY, CONTROL, NOINVERT
+    "O",            ID_FILE_OPEN,           VIRTKEY, CONTROL, NOINVERT
+    "P",            ID_FILE_PRINT,          VIRTKEY, CONTROL, NOINVERT
+    "S",            ID_FILE_SAVE,           VIRTKEY, CONTROL, NOINVERT
+    "V",            ID_EDIT_PASTE,          VIRTKEY, CONTROL, NOINVERT
+    VK_BACK,        ID_EDIT_UNDO,           VIRTKEY, ALT, NOINVERT
+    VK_DELETE,      ID_EDIT_CUT,            VIRTKEY, SHIFT, NOINVERT
+    VK_F6,          ID_NEXT_PANE,           VIRTKEY, NOINVERT
+    VK_F6,          ID_PREV_PANE,           VIRTKEY, SHIFT, NOINVERT
+    VK_INSERT,      ID_EDIT_COPY,           VIRTKEY, CONTROL, NOINVERT
+    VK_INSERT,      ID_EDIT_PASTE,          VIRTKEY, SHIFT, NOINVERT
+    "X",            ID_EDIT_CUT,            VIRTKEY, CONTROL, NOINVERT
+    "Z",            ID_EDIT_UNDO,           VIRTKEY, CONTROL, NOINVERT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOG DISCARDABLE  34, 22, 224, 86
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About netmagic"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,176,6,32,14,WS_GROUP
+    LTEXT           "\n     웹브라우저   \n\n      만든이 :   이석규  1995. 11 \n\n         **  더좋은 프로그램을 위하여 ...",
+                    IDC_STATIC,5,5,140,72
+END
+
+IDD_DIALOG2 DIALOG DISCARDABLE  0, 0, 293, 35
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+FONT 10, "System"
+BEGIN
+    LTEXT           "위치열기 :",IDC_STATIC,6,5,32,8
+    EDITTEXT        IDC_EDIT1,39,3,242,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "OK",IDOK,45,20,50,14
+    PUSHBUTTON      "CANCEL",IDCANCEL,162,20,50,14
+END
+
+IDD_DIALOG3 DIALOG DISCARDABLE  0, 0, 282, 26
+STYLE WS_CHILD
+FONT 10, "System"
+BEGIN
+    LTEXT           "위치 열기 :",IDC_STATIC,6,9,35,8
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "Comments", "안녕하세요 이프로그램은 넷매직입니다.\0"
+            VALUE "CompanyName", "한국의 어느 작은 회사\0"
+            VALUE "FileDescription", "NETMAGIC MFC Application\0"
+            VALUE "FileVersion", "1, 0, 0, 1\0"
+            VALUE "InternalName", "NETMAGIC\0"
+            VALUE "LegalCopyright", "Copyright � 1995\0"
+            VALUE "OriginalFilename", "NETMAGIC.EXE\0"
+            VALUE "ProductName", "넷매직 [NATMAGIC]\0"
+            VALUE "ProductVersion", "1, 0, 0, 1\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+IDR_MAINFRAME           ICON    DISCARDABLE     "res\\netmagic.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE PRELOAD DISCARDABLE 
+BEGIN
+    IDR_MAINFRAME           "netmagic\n\nNetmag\n\n\nNetmagic.Document\nNetmag Document"
+END
+
+STRINGTABLE PRELOAD DISCARDABLE 
+BEGIN
+    AFX_IDS_APP_TITLE       "넷매직"
+    AFX_IDS_IDLEMESSAGE     "대기중"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_INDICATOR_EXT        "EXT"
+    ID_INDICATOR_CAPS       "CAP"
+    ID_INDICATOR_NUM        "NUM"
+    ID_INDICATOR_SCRL       "SCRL"
+    ID_INDICATOR_OVR        "OVR"
+    ID_INDICATOR_REC        "REC"
+    ID_INDICATOR_IN         "받은량"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_FILE_NEW             "Create a new document\n새문서"
+    ID_FILE_OPEN            "Open an existing document\n열기"
+    ID_FILE_CLOSE           "Close the active document\n닫기"
+    ID_FILE_SAVE            "Save the active document\n저장"
+    ID_FILE_SAVE_AS         "Save the active document with a new name\n다른이름으로 저장"
+    ID_FILE_PAGE_SETUP      "Change the printing options\nPage Setup"
+    ID_FILE_PRINT_SETUP     "Change the printer and printing options\nPrint Setup"
+    ID_FILE_PRINT           "Print the active document\n프린트"
+    ID_FILE_PRINT_PREVIEW   "Preview the active document \nPrint PrevIew"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_APP_ABOUT            "프로그램의 버전과 저작권등등을 표시한다.\nAbout"
+    ID_APP_EXIT             "Quit the application; prompts to save documents\nExit"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_FILE_MRU_FILE1       "Open this document"
+    ID_FILE_MRU_FILE2       "Open this document"
+    ID_FILE_MRU_FILE3       "Open this document"
+    ID_FILE_MRU_FILE4       "Open this document"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_NEXT_PANE            "Switch to the next window pane\nNext Pane"
+    ID_PREV_PANE            "Switch back to the previous window pane\nPrevious Pane"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_WINDOW_SPLIT         "Split the active window into panes\nSplit"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_EDIT_CLEAR           "Erase the selection\nErase"
+    ID_EDIT_CLEAR_ALL       "Erase everything\nErase All"
+    ID_EDIT_COPY            "Copy the selection and put it on the Clipboard\nCopy"
+    ID_EDIT_CUT             "Cut the selection and put it on the Clipboard\nCut"
+    ID_EDIT_FIND            "Find the specified text\n찾기"
+    ID_EDIT_PASTE           "Insert Clipboard contents\nPaste"
+    ID_EDIT_REPEAT          "Repeat the last action\nRepeat"
+    ID_EDIT_REPLACE         "Replace specific text with different text\nReplace"
+    ID_EDIT_SELECT_ALL      "Select the entire document\nSelect All"
+    ID_EDIT_UNDO            "Undo the last action\nUndo"
+    ID_EDIT_REDO            "Redo the previously undone action\nRedo"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_VIEW_TOOLBAR         "Show or hide the toolbar\nToggle ToolBar"
+    ID_VIEW_STATUS_BAR      "Show or hide the status bar\nToggle StatusBar"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    AFX_IDS_SCSIZE          "Change the window size"
+    AFX_IDS_SCMOVE          "Change the window position"
+    AFX_IDS_SCMINIMIZE      "Reduce the window to an icon"
+    AFX_IDS_SCMAXIMIZE      "Enlarge the window to full size"
+    AFX_IDS_SCNEXTWINDOW    "Switch to the next document window"
+    AFX_IDS_SCPREVWINDOW    "Switch to the previous document window"
+    AFX_IDS_SCCLOSE         "Close the active window and prompts to save the documents"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    AFX_IDS_SCRESTORE       "Restore the window to normal size"
+    AFX_IDS_SCTASKLIST      "Activate Task List"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    AFX_IDS_PREVIEW_CLOSE   "Close print preview mode\nCancel Preview"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_VIEW_RELOAD          "다시 읽어들이기\n재시도"
+    ID_LOAD_IMAGES          "그림읽어들이기\n그림읽기"
+    ID_GO_BACK              "뒤로\n뒤로"
+    ID_GO_FORWARD           "앞으로\n앞으로"
+    ID_GO_HOME              "홈\n홈"
+    ID_GO_STOP              "멈추기\n멈추기"
+    ID_NETMAGIC_HOME        "넷매직의 홈페이지\n홈페이지"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_BOOKMARKS_ADD        "장소를 저장합니다.\n장소저장"
+END
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "res\netmagic.rc2"  // non-Microsoft Visual C++ edited resources
+
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+#include "afxres.rc"  	// Standard components
+#include "afxprint.rc"	// printing/print preview resources
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

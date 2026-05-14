@@ -1,0 +1,110 @@
+# Makefile for demo program
+
+demo4.exe: demo4.obj keyboard.obj anim.obj world.obj demo.lib supp.lib sega.lib userint.lib rend386.lib
+	tcc -ml demo4.obj keyboard.obj anim.obj world.obj demo.lib supp.lib sega.lib userint.lib rend386.lib
+
+demo.lib: cursors.obj gloveptr.obj mouseptr.obj hdmanip.obj render.obj colormap.obj
+	del demo.lib
+	tlib demo +cursors +gloveptr +mouseptr +hdmanip +render +colormap
+
+rend386.lib:
+	cd int
+	make
+	cd ..
+
+userint.lib:
+	cd userint
+	make
+	cd ..
+
+sega.lib:
+	cd sega
+	make
+	cd ..
+
+supp.lib:
+	cd supp
+	make
+	cd ..
+
+distrib: demo4.zip devel4.zip
+
+demo4.zip: demo4.exe
+	copy doc\demo4.rme read.me
+	del demo4.zip
+	j:\util\pkzip -a -P demo4 read.me demo4.exe
+	j:\util\pkzip -a -P demo4 doc\demo4.doc doc\plg.doc doc\figure.doc
+	j:\util\pkzip -a -P demo4 doc\world.doc doc\colors.doc doc\splits.doc
+	j:\util\pkzip -a -P demo4 doc\coords.doc doc\sega.txt doc\pgcable.doc
+	j:\util\pkzip -a -P demo4 room\*.*
+	del read.me
+
+source4.zip: int\*.c int\*.h int\*.asm int\makefile sega\*.c sega\*.asm \
+             sega\makefile supp\*.c supp\makefile userint\*.c userint\makefile
+	j:\util\pkzip -a -P source4.zip int\*.c int\*.h int\*.asm int\makefile
+	j:\util\pkzip -a -P source4.zip sega\*.c sega\*.asm sega\makefile
+	j:\util\pkzip -a -P source4.zip supp\*.c supp\makefile
+	j:\util\pkzip -a -P source4.zip userint\*.c userint\makefile
+
+devel4.zip: doc\devel4.doc doc\memmodel.doc doc\pdriver.doc doc\vdrivers.doc \
+            rend386.lib sega.lib supp.lib userint.lib \
+            include\cursor.h include\f3dkitd.h include\intmath.h \
+            include\plg.h include\pointer.h include\rend386.h \
+            include\segasupp.c include\segasupp.h include\segio.h \
+            include\splitdef.h include\splits.h include\tasks.h \
+            include\userint.h \
+			demo4.c keyboard.c anim.c world.c cursors.c gloveptr.c mouseptr.c \
+			hdmanip.c render.c colormap.c source4.zip
+	j:\util\pkzip -a -P devel4.zip doc\devel4.doc doc\memmodel.doc doc\pdriver.doc
+	j:\util\pkzip -a -P devel4.zip doc\vdrivers.doc
+	j:\util\pkzip -a -P devel4.zip rend386.lib sega.lib supp.lib userint.lib
+	j:\util\pkzip -a -P devel4.zip include\cursor.h include\f3dkitd.h
+	j:\util\pkzip -a -P devel4.zip include\intmath.h include\plg.h 
+	j:\util\pkzip -a -P devel4.zip include\pointer.h include\rend386.h
+	j:\util\pkzip -a -P devel4.zip include\segasupp.c include\segasupp.h
+	j:\util\pkzip -a -P devel4.zip include\segio.h include\splitdef.h
+	j:\util\pkzip -a -P devel4.zip include\splits.h include\tasks.h
+	j:\util\pkzip -a -P devel4.zip include\userint.h      
+	j:\util\pkzip -a -P devel4.zip demo4.c keyboard.c anim.c world.c cursors.c
+	j:\util\pkzip -a -P devel4.zip gloveptr.c mouseptr.c hdmanip.c render.c
+	j:\util\pkzip -a -P devel4.zip colormap.c makefile
+	j:\util\pkzip -a -P devel4.zip source4.zip
+
+room5.zip:
+	del room5.zip
+	cd room
+	j:\util\pkzip -a -P ..\room5 *.*
+	cd ..
+
+keyboard.obj: keyboard.c include\rend386.h include\userint.h include\plg.h include\pointer.h include\splits.h include\intmath.h include\cursor.h
+	tcc -c -ml keyboard
+
+world.obj: world.c include\rend386.h include\splits.h include\tasks.h include\plg.h include\intmath.h include\pointer.h include\cursor.h include\segasupp.h
+	tcc -c -ml world
+
+anim.obj: anim.c include\rend386.h include\tasks.h
+	tcc -c -ml anim
+
+demo4.obj: demo4.c include\rend386.h include\userint.h include\plg.h include\segasupp.h include\segio.h include\tasks.h include\splits.h include\pointer.h include\intmath.h include\cursor.h
+	tcc -c -ml demo4
+
+colormap.obj: colormap.c include\rend386.h
+	tcc -c -ml colormap
+
+render.obj: render.c include\rend386.h include\f3dkitd.h include\intmath.h include\splits.h
+	tcc -c -ml render
+
+hdmanip.obj: hdmanip.c include\rend386.h include\splits.h include\segasupp.h \
+		include\pointer.h include\cursor.h
+	tcc -c -ml hdmanip
+
+mouseptr.obj: mouseptr.c include\rend386.h include\pointer.h
+	tcc -c -ml mouseptr
+
+gloveptr.obj: gloveptr.c include\rend386.h include\pointer.h include\segasupp.h include\intmath.h
+	tcc -c -ml gloveptr
+
+cursors.obj: cursors.c include/rend386.h include/f3dkitd.h \
+             include/intmath.h include/pointer.h include/cursor.h
+	tcc -c -ml cursors
+

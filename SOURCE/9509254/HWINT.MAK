@@ -1,0 +1,98 @@
+# Microsoft Visual C++ generated build script - Do not modify
+
+PROJ = HWINT
+DEBUG = 1
+PROGTYPE = 0
+CALLER = 
+ARGS = 
+DLLS = 
+D_RCDEFINES = -d_DEBUG
+R_RCDEFINES = 0
+ORIGIN = MSVC
+ORIGIN_VER = 1.00
+PROJPATH = C:\USERS\ESC\INTERUPT\
+USEMFC = 1
+CC = cl
+CPP = cl
+CXX = cl
+CCREATEPCHFLAG = 
+CPPCREATEPCHFLAG = 
+CUSEPCHFLAG = 
+CPPUSEPCHFLAG = 
+FIRSTC = TEST.C      
+FIRSTCPP =             
+RC = rc
+CFLAGS_D_WEXE = /nologo /W3 /FR /G2 /Zi /D_DEBUG /Od /AM /GA /Fd"HWINT.PDB"
+CFLAGS_R_WEXE = /nologo /W3 /FR /O1 /DNDEBUG /AM /GA
+LFLAGS_D_WEXE = /NOLOGO /ONERROR:NOEXE /NOD /PACKC:61440 /CO /ALIGN:16 /STACK:10240
+LFLAGS_R_WEXE = /NOLOGO /ONERROR:NOEXE /NOD /PACKC:61440 /ALIGN:16 /STACK:10240
+LIBS_D_WEXE = mafxcwd oldnames libw commdlg shell olecli olesvr mlibcew
+LIBS_R_WEXE = mafxcw oldnames libw commdlg shell olecli olesvr mlibcew
+RCFLAGS = /nologo
+RESFLAGS = /nologo
+RUNFLAGS = 
+DEFFILE = INTERUPT.DEF
+OBJS_EXT = COMMIO.OBJ 
+LIBS_EXT = 
+!if "$(DEBUG)" == "1"
+CFLAGS = $(CFLAGS_D_WEXE)
+LFLAGS = $(LFLAGS_D_WEXE)
+LIBS = $(LIBS_D_WEXE)
+MAPFILE = nul
+RCDEFINES = $(D_RCDEFINES)
+!else
+CFLAGS = $(CFLAGS_R_WEXE)
+LFLAGS = $(LFLAGS_R_WEXE)
+LIBS = $(LIBS_R_WEXE)
+MAPFILE = nul
+RCDEFINES = $(R_RCDEFINES)
+!endif
+!if [if exist MSVC.BND del MSVC.BND]
+!endif
+SBRS = HWINT.SBR
+
+
+HWINT_DEP = c:\users\esc\interupt\interupt.h
+
+
+INTERUPT_RCDEP = 
+
+COMMIO_DEP = 
+
+all:	$(PROJ).EXE $(PROJ).BSC
+
+HWINT.OBJ:	HWINT.C $(HWINT_DEP)
+	$(CC) $(CFLAGS) $(CUSEPCHFLAG) /c HWINT.C
+
+INTERUPT.RES:	INTERUPT.RC $(INTERUPT_RCDEP)
+	$(RC) $(RCFLAGS) $(RCDEFINES) -r INTERUPT.RC
+
+
+$(PROJ).EXE::	INTERUPT.RES
+
+$(PROJ).EXE::	HWINT.OBJ $(OBJS_EXT) $(DEFFILE)
+	echo >NUL @<<$(PROJ).CRF
+HWINT.OBJ +
+$(OBJS_EXT)
+$(PROJ).EXE
+$(MAPFILE)
+F:\MSVC\LIB\+
+F:\MSVC\MFC\LIB\+
+$(LIBS)
+$(DEFFILE);
+<<
+	link $(LFLAGS) @$(PROJ).CRF
+	$(RC) $(RESFLAGS) INTERUPT.RES $@
+	@copy $(PROJ).CRF MSVC.BND
+
+$(PROJ).EXE::	INTERUPT.RES
+	if not exist MSVC.BND 	$(RC) $(RESFLAGS) INTERUPT.RES $@
+
+run: $(PROJ).EXE
+	$(PROJ) $(RUNFLAGS)
+
+
+$(PROJ).BSC: $(SBRS)
+	bscmake @<<
+/o$@ $(SBRS)
+<<

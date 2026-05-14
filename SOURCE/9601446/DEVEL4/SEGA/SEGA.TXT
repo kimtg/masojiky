@@ -1,0 +1,14 @@
+
+ Volume in drive D is KTK        
+ Volume Serial Number is 4064-16F1
+ Directory of D:\VRKIT2\DEVEL4\SEGA
+
+.            <DIR>         09-20-95  11:35p
+..           <DIR>         09-20-95  11:35p
+GLOVDELH ASM         4,359 08-06-92   6:53p
+MAKEFILE               269 08-26-92  10:18a
+SGSPPT   C          16,586 09-21-92  10:53a
+TIMER    C           6,364 09-17-92  10:48a
+SEGA     TXT             0 11-05-95  10:40p
+        7 file(s)         27,578 bytes
+                       1,531,904 bytes free

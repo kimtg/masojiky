@@ -1,0 +1,218 @@
+# **********************************************
+#
+#  'AIR-BASE'
+#
+#  Written by Kwon, Tae-Kyung
+#  Student 8934006
+#  Electrical Engineering Dept.
+#  Soong-Sil Univ.
+#  Samsung Membership 5th.
+#
+# **********************************************
+
+
+title  -- SS MEMBERSHIP --
+title .                   .
+title    VIRTUAL  REALITY
+title .                   .
+title    KWON,  TAE-KYUNG
+
+
+
+loadpath airbase
+stepsize 2
+
+options a   # camera angles are tilt,pan,roll
+
+light 10000, 10000, -200
+
+worldscale 1.0
+
+hither 5
+yon 1000000
+
+#start 4500, 160, -7500 0, 0, 0, 1
+camera 1 4500, 160, -7500 0, 0, 0, 1
+camera 2 -4899,596,-4914 0,766,0 1
+camera 3 -3676, 1960, -850   19,395,0  .91
+camera 4 7275,272,-6389 0,-31,0  1
+camera 5 6902,272,18753 0,4,0 1
+camera 6 5517,5536,33696 0,0,0 1
+camera 7 5044,5776,35335 0,-190,0 1
+camera 8 8418,3640,-9407 31,334,0 1
+camera 9 4857,552,-4840 0,698,0 1
+
+ambient 56
+groundcolor 75  # desert sand
+
+
+# guard tower 1
+object tower 1,1,1 0,0,0 4795, 0, -4995   0 .
+object tower 1,1,1 0,0,0 -4995, 0, -4995  0 .
+object tower 1,1,1 0,0,0 -4995, 0, 4795   0 .
+object tower 1,1,1 0,0,0 4795, 0, 4795    0 .
+
+# runway
+object runway 1,1,1 0,0,0 4948,0,-7500 0 .
+object runway 1,1,1 0,0,0 4948,0,15000 0 .
+
+# landing zone
+object guide  0.5,0.5,0.5 0,0,0 5623, 0, 33194 0 .
+object guide  0.5,0.5,0.5 0,0,0 6298, 0, 33194 0 .
+object guide  0.5,0.5,0.5 0,0,0 6973, 0, 33194 0 .
+
+
+# guide line
+object guide  0.5,0.5,0.5 0,0,0 6298, 0, -7000 0 .
+object guide  0.5,0.5,0.5 0,0,0 6298, 0, -4750 0 .
+
+object guide  0.5,0.5,0.5 0,0,0 6298, 0, -2500 0 .
+object guide  0.5,0.5,0.5 0,0,0 6298, 0, -250 0 .
+
+object guide  0.5,0.5,0.5 0,0,0 6298, 0,  2000 0 .
+object guide  0.5,0.5,0.5 0,0,0 6298, 0,  4250 0 .
+
+object guide  0.5,0.5,0.5 0,0,0 6298, 0,  6500 0 .
+object guide  0.5,0.5,0.5 0,0,0 6298, 0,  8750 0 .
+
+object guide  0.5,0.5,0.5 0,0,0 6298, 0, 11000 0 .
+object guide  0.5,0.5,0.5 0,0,0 6298, 0, 13250 0 .
+
+object guide  0.5,0.5,0.5 0,0,0 6298, 0, 15500 0 .
+object guide  0.5,0.5,0.5 0,0,0 6298, 0, 17750 0 .
+
+object guide  0.5,0.5,0.5 0,0,0 6298, 0, 20000 0 .
+object guide  0.5,0.5,0.5 0,0,0 6298, 0, 22250 0 .
+
+object guide  0.5,0.5,0.5 0,0,0 6298, 0, 24500 0 .
+object guide  0.5,0.5,0.5 0,0,0 6298, 0, 26750 0 .
+
+# guide lamp
+object lamp   1,1,1 0,0,0 4948, 0, -7000 0 .
+object lamp   1,1,1 0,0,0 4948, 0, -4750 0 .
+object lamp   1,1,1 0,0,0 7948, 0, -7000 0 .
+object lamp   1,1,1 0,0,0 7948, 0, -4750 0 .
+
+object lamp   1,1,1 0,0,0 4948, 0, -2500 0 .
+object lamp   1,1,1 0,0,0 4948, 0, -250 0 .
+
+object lamp   1,1,1 0,0,0 7948, 0, -2500 0 .
+object lamp   1,1,1 0,0,0 7948, 0, -250 0 .
+
+object lamp   1,1,1 0,0,0 4948, 0,  2000 0 .
+object lamp   1,1,1 0,0,0 4948, 0,  4250 0 .
+
+object lamp   1,1,1 0,0,0 7948, 0,  2000 0 .
+object lamp   1,1,1 0,0,0 7948, 0,  4250 0 .
+
+object lamp   1,1,1 0,0,0 4948, 0,  6500 0 .
+object lamp   1,1,1 0,0,0 4948, 0,  8750 0 .
+
+object lamp   1,1,1 0,0,0 7948, 0,  6500 0 .
+object lamp   1,1,1 0,0,0 7948, 0,  8750 0 .
+
+object lamp   1,1,1 0,0,0 4948, 0, 11000 0 .
+object lamp   1,1,1 0,0,0 4948, 0, 13250 0 .
+
+object lamp   1,1,1 0,0,0 7948, 0, 11000 0 .
+object lamp   1,1,1 0,0,0 7948, 0, 13250 0 .
+
+object lamp   1,1,1 0,0,0 4948, 0, 15500 0 .
+object lamp   1,1,1 0,0,0 4948, 0, 17750 0 .
+
+object lamp   1,1,1 0,0,0 7948, 0, 15500 0 .
+object lamp   1,1,1 0,0,0 7948, 0, 17750 0 .
+
+object lamp   1,1,1 0,0,0 4948, 0, 20000 0 .
+object lamp   1,1,1 0,0,0 4948, 0, 22250 0 .
+
+object lamp   1,1,1 0,0,0 7948, 0, 20000 0 .
+object lamp   1,1,1 0,0,0 7948, 0, 22250 0 .
+
+object lamp   1,1,1 0,0,0 4948, 0, 24500 0 .
+object lamp   1,1,1 0,0,0 4948, 0, 26750 0 .
+
+object lamp   1,1,1 0,0,0 7948, 0, 24500 0 .
+object lamp   1,1,1 0,0,0 7948, 0, 26750 0 .
+
+object lamp   1,1,1 0,0,0 4948, 0, 29000 0 .
+object lamp   1,1,1 0,0,0 4948, 0, 31250 0 .
+
+object lamp   1,1,1 0,0,0 7948, 0, 29000 0 .
+object lamp   1,1,1 0,0,0 7948, 0, 31250 0 .
+
+# airplane
+object plane 1,1,1  -18.4 7.8 10.6      -491,5785,3952  0
+object plane 1,1,1  -10.2 -32.5 11.0    -2293,2483,2182 0
+object plane 1,1,1  0,0,0               -1740,146,2085  0
+object plane 1,1,1  0,0,0               -1740,146,24    0
+#object plane 1,1,1  0,0,0               -1740,146,-1947 0
+#object plane 1,1,1  0,0,0               -1740,146,-3960 0
+object plane 1,1,1 0.0,-90,9              7216,532,19460  0
+object plane 1,1,1 8.0,-94.0,16.5       5276,5569,34736 0
+
+# taxi
+object taxi 1,1,1 0,0,0 4500,160,-5540
+ployobj 4 0x11ff 4500,0,-3540 8500,0,3540 8500,0-7540 4500,0,-7540
+
+animation 1 # taxi ride control
+ state wait_in
+   do sensor(4500,-1000,-7540 8500,4000,-3540)[bal=0 exit][bal=2]
+   do taxi=attach(1) [state=wait_end]
+ state wait_end
+   if (bal=1) taxi=attach(0) [state=wait_out taxi=0]
+ state wait_out
+   do sensor(3500,-1000,-8540 9500,4000-2540)[state=wait_in][]
+
+animation 150 # taxi ride move
+ state wait_in
+   if (bal=2) set[state=up]
+ state up
+   do taxi=step(x,2000,x x,x,x)[][]
+   do taxi=postest(x,0,x x,40000,x)[state=down][]
+   do taxi=selected(1)[][state=down]
+ state down
+   do taxi=step(x,-2000,x x,x,x)[][]
+   do taxi=poslimit(x,4500,x x,x,x)[state=wait_in bal=1][]
+
+# barracks
+object barracks 1,1,1 0,-90,0 -2500,0,-4500 0 . 
+object barracks 1,1,1 0,-90,0 -2500,0,-2500 0 . 
+object barracks 1,1,1 0,-90,0 -2500,0,-500  0 . 
+object barracks 1,1,1 0,-90,0 -2500,0,1500  0 . 
+object barracks 1,1,1 0,-90,0 -2500,0,3500  0 . 
+
+# flagpole
+object flag 1,1,1 0,-90,0 -2300,0,-3700
+object flag 1,1,1 0,-90,0 -2300,0,-1700
+object flag 1,1,1 0,-90,0 -2300,0,300
+object flag 1,1,1 0,-90,0 -2300,0,2300
+object flag 1,1,1 0,-90,0 -2300,0,4300
+
+# guard booth
+object booth 1,1,1 0,0,0 3800,0,-5300   0 . 
+figure gate=gate 1,1,1 0,0,0 4100, 0, -5200
+
+# the fence surrounding the base
+# object fence 1,1,1 0,0,0 0,0,0 0 . 
+
+animation 15
+
+state closed
+        do gate.gate = selected(1) [] [state=opening]
+
+state opening
+        do gate.gate = step(x,x,x, x,x,15) [] []
+        do gate.gate = rotlimit(x,x,0, x,x,45) [state=open] []
+
+state open
+        do gate.gate = selected(1) [] [state=closing]
+
+state closing
+        do gate.gate = step(x,x,x, x,x,-15) [] []
+        do gate.gate = rotlimit(x,x,0 x,x,45) [state=closed] []
+
+#End of airbase.wld
+
+
+

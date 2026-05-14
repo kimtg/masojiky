@@ -1,0 +1,42 @@
+; EDI Install for Windows V1.3 - Installation Script
+; Eschalon Development Inc.
+
+
+[Application] 
+; Application information
+Name=마소지기++
+Title=마소지기++ 인스톨 for Windows
+Directory=C:\masojiky\
+PM Group=마소지기++
+Free Space=1400
+ 
+
+[Disks] 
+;List of disks needed.  Names are used for user request.  They
+;do not need to be the disk's label.
+1=마소지기 1번 디스크
+ 
+
+[Directories] 
+;lists of directories that must be created from the destination directory 
+;files to be copied are in the same directory structure on the 
+;floppy (by default)
+
+
+[Files] 
+;description, name, (dir #), (diskette #), (Compressed)
+소스편집하기 위한 에디터 = muledit.exe       0 1 N
+자료검색을 위한 마소지기 ++= masojiky.exe      0 1 N
+database file1 = data.db 0 1 n
+database file2 = data.mb 0 1 n
+database file3 = data.px 0 1 n
+
+[PM Group]
+;description, Command line (with relative path), Icon name (with relative path), Icon index
+;Use "%s" (without the quotes) to specify the files path.  Do't forget the "\"!
+;Enclose command line in quotes (") if it contains any parameters.
+;(EX: "WRITE.EXE %s\TEXT.WRI" WRITE.EXE 0)
+
+마소지기++=%s\masojiky.EXE %s\masojiky.EXE 0
+멀티에디터=%s\muledit.exe %s\muledit.exe 0
+

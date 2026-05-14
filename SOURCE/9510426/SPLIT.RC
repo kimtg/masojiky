@@ -1,0 +1,659 @@
+//Microsoft App Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+#ifdef APSTUDIO_INVOKED
+//////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""res\\split.rc2""  // non-App Studio edited resources\r\n"
+    "\r\n"
+    "#include ""afxres.rc""  \011// Standard components\r\n"
+    "#include ""afxprint.rc""\011// printing/print preview resources\r\n"
+    "\0"
+END
+
+/////////////////////////////////////////////////////////////////////////////////////
+#endif    // APSTUDIO_INVOKED
+
+
+//////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+IDR_MAINFRAME           ICON    DISCARDABLE     "RES\\SPLIT.ICO"
+IDI_ICON1               ICON    DISCARDABLE     "RES\\ICON1.ICO"
+
+//////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDR_MAINFRAME           BITMAP  MOVEABLE PURE   "RES\\TOOLBAR.BMP"
+IDB_BITMAP1             BITMAP  DISCARDABLE     "RES\\BITMAP1.BMP"
+IDB_BITMAP2             BITMAP  DISCARDABLE     "RES\\BITMAP2.BMP"
+IDB_BITMAP3             BITMAP  DISCARDABLE     "RES\\BITMAP3.BMP"
+IDB_BITMAP4             BITMAP  DISCARDABLE     "RES\\BITMAP4.BMP"
+
+//////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MAINFRAME MENU PRELOAD DISCARDABLE 
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&New\tCtrl+N",                ID_FILE_NEW
+        MENUITEM "&Open...\tCtrl+O",            ID_FILE_OPEN
+        MENUITEM "&Save\tCtrl+S",               ID_FILE_SAVE
+        MENUITEM "Save &As...",                 ID_FILE_SAVE_AS
+        MENUITEM SEPARATOR
+        MENUITEM "&Print...\tCtrl+P",           ID_FILE_PRINT
+        MENUITEM "Print Pre&view",              ID_FILE_PRINT_PREVIEW
+        MENUITEM "P&rint Setup...",             ID_FILE_PRINT_SETUP
+        MENUITEM SEPARATOR
+        MENUITEM "Recent File",                 ID_FILE_MRU_FILE1, GRAYED
+        MENUITEM SEPARATOR
+        MENUITEM "E&xit",                       ID_APP_EXIT
+    END
+    POPUP "&Edit"
+    BEGIN
+        MENUITEM "&Undo\tCtrl+Z",               ID_EDIT_UNDO
+        MENUITEM SEPARATOR
+        MENUITEM "Cu&t\tCtrl+X",                ID_EDIT_CUT
+        MENUITEM "&Copy\tCtrl+C",               ID_EDIT_COPY
+        MENUITEM "&Paste\tCtrl+V",              ID_EDIT_PASTE
+    END
+    POPUP "&View"
+    BEGIN
+        MENUITEM "&Toolbar",                    ID_VIEW_TOOLBAR
+        MENUITEM "&Status Bar",                 ID_VIEW_STATUS_BAR
+    END
+    POPUP "&Help"
+    BEGIN
+        MENUITEM "&About Split...",             ID_APP_ABOUT
+    END
+    POPUP "&Information "
+    BEGIN
+        MENUITEM "&Database",                   ID_INFORMATION_DATABASE
+        MENUITEM "&Table",                      ID_INFORMATION_TABLE
+    END
+END
+
+
+//////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+IDR_MAINFRAME ACCELERATORS PRELOAD MOVEABLE PURE 
+BEGIN
+    "N",            ID_FILE_NEW,            VIRTKEY,CONTROL
+    "O",            ID_FILE_OPEN,           VIRTKEY,CONTROL
+    "S",            ID_FILE_SAVE,           VIRTKEY,CONTROL
+    "P",            ID_FILE_PRINT,          VIRTKEY,CONTROL
+    "Z",            ID_EDIT_UNDO,           VIRTKEY,CONTROL
+    "X",            ID_EDIT_CUT,            VIRTKEY,CONTROL
+    "C",            ID_EDIT_COPY,           VIRTKEY,CONTROL
+    "V",            ID_EDIT_PASTE,          VIRTKEY,CONTROL
+    VK_BACK,        ID_EDIT_UNDO,           VIRTKEY,ALT
+    VK_DELETE,      ID_EDIT_CUT,            VIRTKEY,SHIFT
+    VK_INSERT,      ID_EDIT_COPY,           VIRTKEY,CONTROL
+    VK_INSERT,      ID_EDIT_PASTE,          VIRTKEY,SHIFT
+    VK_F6,          ID_NEXT_PANE,           VIRTKEY 
+    VK_F6,          ID_PREV_PANE,           VIRTKEY,SHIFT
+END
+
+
+//////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOG DISCARDABLE  34, 22, 217, 55
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About Split"
+FONT 8, "MS Sans Serif"
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,11,17,20,20
+    LTEXT           "Split Application Version 1.0",IDC_STATIC,40,10,119,8
+    LTEXT           "Copyright \251 1995",IDC_STATIC,40,25,119,8
+    DEFPUSHBUTTON   "OK",IDOK,176,6,32,14,WS_GROUP
+END
+
+IDD_DIALOG1 DIALOG DISCARDABLE  0, 0, 423, 451
+STYLE WS_CHILD | WS_VSCROLL | WS_HSCROLL
+FONT 10, "MS Sans Serif"
+BEGIN
+    CONTROL         "GRID.VBX;Grid;Grid1",IDC_GRID1,"VBControl",
+                    WS_CLIPSIBLINGS | WS_BORDER | WS_VSCROLL | WS_TABSTOP,6,
+                    9,401,251
+END
+
+IDD_DIALOG2 DIALOG DISCARDABLE  0, 0, 210, 172
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+FONT 10, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "Select ",IDOK,8,146,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,70,146,50,14
+    COMBOBOX        IDC_COMBO1,42,7,147,75,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    LISTBOX         IDC_LIST1,5,33,79,56,LBS_SORT | LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_TABSTOP
+    LISTBOX         IDC_LIST2,95,35,97,54,LBS_SORT | LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_TABSTOP
+    LISTBOX         IDC_LIST3,7,106,188,32,LBS_SORT | LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "DB name",IDC_STATIC,7,9,30,7
+    LTEXT           "TableName",IDC_STATIC,6,21,47,11
+    LTEXT           "FieldName",IDC_STATIC,97,22,35,7
+    LTEXT           "Chois",IDC_STATIC,5,94,74,8
+END
+
+IDD_DIALOG3 DIALOG DISCARDABLE  0, 0, 147, 129
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Database "
+FONT 10, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,91,86,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,91,107,50,14
+    LISTBOX         IDC_LIST1,4,21,75,99,LBS_SORT | LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Create",IDC_CREATE,92,24,47,13
+    PUSHBUTTON      "Drop",IDC_DROP,91,47,49,14
+    LTEXT           "Available Database ",IDC_STATIC,6,7,71,9
+    PUSHBUTTON      "Use",IDC_BUTTON1,91,66,48,14
+END
+
+IDD_DIALOG4 DIALOG DISCARDABLE  0, 0, 185, 92
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Dialog"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,129,6,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,129,23,50,14
+    CONTROL         "TABBED.VBX;TABBED;Tabbed1",IDC_TABBED1,"VBControl",
+                    WS_CLIPSIBLINGS | WS_TABSTOP,11,12,107,70
+    LISTBOX         IDC_LIST1,35,44,54,19,LBS_SORT | LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "MADONNA.VBX;MADONNA;MADONNA1",IDC_MADONNA1,"VBControl",
+                    WS_CLIPSIBLINGS | WS_TABSTOP,34,28,16,17
+END
+
+IDD_DIALOG5 DIALOG DISCARDABLE  0, 0, 189, 195
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Dialog"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,128,172,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,24,170,50,14
+    CONTROL         "TABBED.VBX;TABBED;Tabbed1",IDC_TABBED1,"VBControl",
+                    WS_CLIPSIBLINGS | WS_TABSTOP,13,12,161,143
+    CONTROL         "THREED.VBX;SSFrame;Frame3D2",IDC_FRAME3D2,"VBControl",
+                    WS_CLIPSIBLINGS | WS_CLIPCHILDREN | WS_TABSTOP,30,50,122,
+                    59
+    CONTROL         "THREED.VBX;SSPanel;Panel3D3",IDC_PANEL3D3,"VBControl",
+                    WS_CLIPSIBLINGS | WS_CLIPCHILDREN | WS_TABSTOP,36,44,117,
+                    82
+    CONTROL         "THREED.VBX;SSCommand;Command3D1",IDC_COMMAND3D1,
+                    "VBControl",WS_CLIPSIBLINGS | WS_TABSTOP,40,65,88,23
+    CONTROL         "THREED.VBX;SSOption;Option3D1",IDC_OPTION3D1,
+                    "VBControl",WS_CLIPSIBLINGS | WS_TABSTOP,27,66,40,20
+    EDITTEXT        IDC_EDIT1,51,52,76,12,ES_AUTOHSCROLL
+    CONTROL         "THREED.VBX;SSOption;Option3D2",IDC_OPTION3D2,
+                    "VBControl",WS_CLIPSIBLINGS | WS_TABSTOP,59,95,32,33
+    LISTBOX         IDC_LIST1,74,55,78,53,LBS_SORT | LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "GRID.VBX;Grid;Grid1",IDC_GRID1,"VBControl",
+                    WS_CLIPSIBLINGS | WS_BORDER | WS_TABSTOP,35,58,95,68
+END
+
+IDD_DIALOG6 DIALOG DISCARDABLE  0, 0, 149, 169
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Drop Dialog "
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,17,146,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,86,147,50,14
+    LISTBOX         IDC_LIST1,8,76,129,51,LBS_SORT | LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_TABSTOP
+    LISTBOX         IDC_LIST2,7,39,130,11,NOT LBS_NOTIFY | LBS_SORT | 
+                    WS_TABSTOP
+    LTEXT           "SQL statement ",IDC_STATIC,7,18,83,13
+    LTEXT           "Table Name ",IDC_STATIC,7,60,51,11
+END
+
+IDD_DIALOG7 DIALOG DISCARDABLE  0, 0, 258, 187
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Dialog"
+FONT 9, "MS Sans Serif"
+BEGIN
+    LISTBOX         IDC_LIST1,13,26,67,84,LBS_SORT | LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_TABSTOP
+    LISTBOX         IDC_LIST2,90,26,94,85,LBS_SORT | LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_TABSTOP
+    LISTBOX         IDC_LIST3,15,130,171,44,LBS_SORT | LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Table Name ",IDC_STATIC,14,12,63,7
+    LTEXT           "Field Name",IDC_STATIC,90,10,73,10
+    LTEXT           "Selected Field Name",IDC_STATIC,14,116,85,10
+    PUSHBUTTON      "Add",IDC_ADD,199,26,48,15
+    PUSHBUTTON      "Delete ",IDC_DELETE,200,55,49,15
+    PUSHBUTTON      "Join",IDC_JOIN,200,83,49,15
+    PUSHBUTTON      "OK",IDOK,202,130,49,14
+    PUSHBUTTON      "Cancel",IDCANCEL,201,159,48,15
+END
+
+IDD_DIALOG8 DIALOG DISCARDABLE  0, 0, 185, 92
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Dialog"
+FONT 8, "MS Sans Serif"
+BEGIN
+    PUSHBUTTON      "OK",IDOK,31,58,50,14
+    CONTROL         "Cancel",IDCANCEL,"Button",BS_OWNERDRAW | WS_TABSTOP,95,
+                    60,50,14
+END
+
+IDD_DIALOG9 DIALOG DISCARDABLE  0, 0, 185, 92
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Dialog"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,70,76,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,7,75,50,14
+    CONTROL         "PIX.VBX;Pix;Pix1",IDC_PIX1,"VBControl",WS_CLIPSIBLINGS | 
+                    WS_TABSTOP,9,10,163,52
+END
+
+IDD_DIALOG10 DIALOG DISCARDABLE  0, 0, 140, 81
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Create Database "
+FONT 10, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,11,49,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,72,49,50,14
+    LTEXT           "Database Name ",IDC_STATIC,9,10,55,8
+    EDITTEXT        IDC_EDIT1,9,23,115,16,ES_AUTOHSCROLL
+END
+
+IDD_DIALOG11 DIALOG DISCARDABLE  0, 0, 226, 200
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Create Table"
+FONT 10, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,7,177,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,71,178,50,14
+    LTEXT           "Database Name ",IDC_STATIC,7,12,52,8
+    LTEXT           "Table Name ",IDC_STATIC,12,58,40,8
+    EDITTEXT        IDC_EDIT1,64,9,88,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT2,58,55,87,14,ES_AUTOHSCROLL
+    GROUPBOX        "Table Information",IDC_STATIC,5,43,210,67
+    LTEXT           "Type",IDC_STATIC,13,76,30,8
+    COMBOBOX        IDC_COMBO1,57,74,89,13,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Length",IDC_STATIC,14,92,30,8
+    EDITTEXT        IDC_EDIT3,58,91,88,13,ES_AUTOHSCROLL
+    LTEXT           "Sql Statement ",IDC_STATIC,7,30,44,7
+    EDITTEXT        IDC_EDIT4,56,28,160,14,ES_AUTOHSCROLL
+    LISTBOX         IDC_LIST2,6,127,209,44,LBS_SORT | LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Add",IDC_BUTTON1,152,57,52,11
+    PUSHBUTTON      "Delete",IDC_BUTTON2,152,74,53,12
+    LTEXT           "Table Field",IDC_STATIC,9,117,55,9
+END
+
+IDD_DIALOG12 DIALOG DISCARDABLE  0, 0, 184, 140
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Table Information"
+FONT 10, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,127,91,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,127,113,50,14
+    LTEXT           "Database Name",IDC_STATIC,4,8,52,9
+    EDITTEXT        IDC_EDIT1,56,8,61,13,ES_AUTOHSCROLL
+    LTEXT           "Table Name",IDC_STATIC,5,27,41,8
+    LISTBOX         IDC_LIST1,4,42,114,84,LBS_SORT | LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Create",IDC_BUTTON1,127,27,49,14
+    PUSHBUTTON      "Drop ",IDC_BUTTON2,127,47,49,15
+    PUSHBUTTON      "Use",IDC_BUTTON3,128,67,48,14
+END
+
+IDD_DIALOG13 DIALOG DISCARDABLE  0, 0, 182, 215
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Insert .Update.Delete"
+FONT 10, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,94,192,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,25,191,50,14
+    LTEXT           "Database Name",IDC_STATIC,8,15,54,7
+    LTEXT           "Table Name",IDC_STATIC,9,30,43,9
+    EDITTEXT        IDC_EDIT1,67,13,98,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT2,67,29,98,12,ES_AUTOHSCROLL
+    CONTROL         "GRID.VBX;Grid;Grid1",IDC_GRID1,"VBControl",
+                    WS_CLIPSIBLINGS | WS_BORDER | WS_TABSTOP,12,53,153,130
+END
+
+IDD_DIALOG14 DIALOG DISCARDABLE  0, 0, 256, 134
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Dialog"
+FONT 10, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,196,28,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,196,50,50,14
+    LISTBOX         IDC_LIST1,7,26,180,94,LBS_SORT | LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_TABSTOP
+    LTEXT           "SQL command",IDC_STATIC,9,9,87,9
+END
+
+
+//////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_DIALOG1 DLGINIT
+BEGIN
+    1008, 0x400, 85, 0
+0x0900, 0x4449, 0x5f43, 0x5247, 0x4449, 0x0131, 0x0000, 0xff02, 0xffff, 
+0x0300, 0x0040, 0x0040, 0x0a04, 0xff3d, 0x0000, 0x0000, 0x0000, 0x02bc, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x534d, 0x5320, 0x6e61, 0x2073, 0x6553, 
+0x6972, 0x0066, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0015, 0x2317, 0x1800, 0x000a, "\377" 
+    0
+END
+
+IDD_DIALOG4 DLGINIT
+BEGIN
+    1017, 0x400, 87, 0
+0x0b00, 0x4449, 0x5f43, 0x4154, 0x4242, 0x4445, 0x0131, 0x0000, 0x0a02, 
+0x0c00, 0xff3d, 0x0007, 0x0000, 0x0000, 0x02bc, 0x0000, 0x0000, 0x0201, 
+0x2202, 0x7953, 0x7473, 0x6d65, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0011, 
+0x0512, 0x1300, 0x0001, 0x0114, 0x1500, 0x1602, 0x0168, "\377" 
+    1016, 0x400, 21, 0
+0x0c00, 0x4449, 0x5f43, 0x414d, 0x4f44, 0x4e4e, 0x3141, 0x0001, 0x0200, 
+0x0004, "\377" 
+    0
+END
+
+IDD_DIALOG5 DLGINIT
+BEGIN
+    1017, 0x400, 87, 0
+0x0b00, 0x4449, 0x5f43, 0x4154, 0x4242, 0x4445, 0x0131, 0x0000, 0x0a02, 
+0x0c00, 0xff3d, 0x0007, 0x0000, 0x0000, 0x02bc, 0x0000, 0x0000, 0x0201, 
+0x2202, 0x7953, 0x7473, 0x6d65, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0011, 
+0x0312, 0x1300, 0x0000, 0x0114, 0x1500, 0x1600, 0x0168, "\377" 
+    1022, 0x400, 82, 0
+0x0c00, 0x4449, 0x5f43, 0x5246, 0x4d41, 0x3345, 0x3244, 0x0001, 0x0400, 
+0x080b, 0x7246, 0x6d61, 0x3365, 0x3244, 0x3d0c, 0x07ff, 0x0000, 0x0000, 
+0xbc00, 0x0002, 0x0000, 0x0100, 0x0202, 0x5322, 0x7379, 0x6574, 0x006d, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x1500, 0xff00, 
+    1023, 0x400, 82, 0
+0x0c00, 0x4449, 0x5f43, 0x4150, 0x454e, 0x334c, 0x3344, 0x0001, 0x0400, 
+0x000e, 0x080f, 0x6150, 0x656e, 0x336c, 0x3344, 0x3d10, 0x07ff, 0x0000, 
+0x0000, 0xbc00, 0x0002, 0x0000, 0x0100, 0x0202, 0x5322, 0x7379, 0x6574, 
+0x006d, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0xff00, 
+    1024, 0x400, 89, 0
+0x0e00, 0x4449, 0x5f43, 0x4f43, 0x4d4d, 0x4e41, 0x3344, 0x3144, 0x0001, 
+0x0400, 0x0a0b, 0x6f43, 0x6d6d, 0x6e61, 0x3364, 0x3144, 0x3d0c, 0x07ff, 
+0x0000, 0x0000, 0xbc00, 0x0002, 0x0000, 0x0100, 0x0202, 0x5322, 0x7379, 
+0x6574, 0x006d, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x1600, 0x1700, 0x0000, "\377" 
+    1025, 0x400, 84, 0
+0x0d00, 0x4449, 0x5f43, 0x504f, 0x4954, 0x4e4f, 0x4433, 0x0131, 0x0000, 
+0x0b04, 0x4f09, 0x7470, 0x6f69, 0x336e, 0x3144, 0x3d0c, 0x07ff, 0x0000, 
+0x0000, 0xbc00, 0x0002, 0x0000, 0x0100, 0x0202, 0x5322, 0x7379, 0x6574, 
+0x006d, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x1600, 0xff00, 
+    1026, 0x400, 84, 0
+0x0d00, 0x4449, 0x5f43, 0x504f, 0x4954, 0x4e4f, 0x4433, 0x0132, 0x0000, 
+0x0b04, 0x4f09, 0x7470, 0x6f69, 0x336e, 0x3244, 0x3d0c, 0x07ff, 0x0000, 
+0x0000, 0xbc00, 0x0002, 0x0000, 0x0100, 0x0202, 0x5322, 0x7379, 0x6574, 
+0x006d, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x1600, 0xff00, 
+    1008, 0x400, 69, 0
+0x0900, 0x4449, 0x5f43, 0x5247, 0x4449, 0x0131, 0x0000, 0x0a04, 0xff3d, 
+0x0007, 0x0000, 0x0000, 0x02bc, 0x0000, 0x0000, 0x0201, 0x2202, 0x7953, 
+0x7473, 0x6d65, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0015, "\377" 
+    0
+END
+
+IDD_DIALOG9 DLGINIT
+BEGIN
+    1043, 0x400, 1290, 0
+0x0800, 0x4449, 0x5f43, 0x4950, 0x3158, 0x0001, 0x0300, 0x000b, 0xf60d, 
+0x4204, 0xf64d, 0x0004, 0x0000, 0x0000, 0x7600, 0x0000, 0x2800, 0x0000, 
+0x3000, 0x0000, 0x3000, 0x0000, 0x0100, 0x0400, 0x0000, 0x0000, 0x8000, 
+0x0004, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x8000, 0x0000, 0x0080, 0x0000, 0x8080, 0x8000, 
+0x0000, 0x8000, 0x8000, 0x8000, 0x0080, 0x8000, 0x8080, 0xc000, 0xc0c0, 
+0x0000, 0xff00, 0x0000, 0x00ff, 0x0000, 0xffff, 0xff00, 0x0000, 0xff00, 
+0xff00, 0xff00, 0x00ff, 0xff00, 0xffff, 0xff00, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xdddd, 0xdddd, 0xffdd, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xddff, 0xdddd, 0xffdf, 
+0xffff, 0xddff, 0xffdf, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xdffd, 0xffff, 0xffff, 0xffff, 0xffff, 0xdfdd, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffdd, 0xffff, 0xffff, 0xffff, 0xffff, 0xddff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xfdff, 0xffdf, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffdf, 0xffff, 0xffff, 0xffff, 0xffff, 0xddff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xdfdd, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xdffd, 0xffff, 0xf6ff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xddfd, 0xffff, 0xffff, 0xffff, 0xffff, 0xfffd, 0xffff, 0xffff, 0xff66, 
+0xffff, 0xffff, 0xffff, 0xfdfd, 0xffff, 0xffff, 0xffff, 0xffff, 0xffdd, 
+0xffff, 0xffff, 0x66f6, 0xff6f, 0xffff, 0x66f6, 0xffff, 0xffdf, 0xffff, 
+0xffff, 0xffff, 0xffdf, 0xffff, 0xffff, 0xffff, 0x66f6, 0x6666, 0xff6f, 
+0xffff, 0xffdd, 0xffff, 0xffff, 0xffff, 0xffdf, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xdffd, 0xffff, 0xffff, 0xfdff, 0xffdf, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xdfff, 0xffff, 
+0xffff, 0xfdff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xddff, 0xffff, 0xffff, 0xfdff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xff66, 0xffff, 0xffff, 0xffff, 0xfdff, 0xffff, 0xffff, 0xfdff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xfdff, 0xffff, 
+0xffff, 0xfdff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0x6ff6, 
+0xffff, 0xfdff, 0xffff, 0xffff, 0xfdff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xff66, 0xffff, 0xfdff, 0xffff, 0xffff, 0xfdff, 0xffff, 
+0xffff, 0x66f6, 0xffff, 0xffff, 0xf6ff, 0xff6f, 0xffff, 0xfdff, 0xffff, 
+0xffff, 0xfdff, 0xffdf, 0xffff, 0x66f6, 0xffff, 0xffff, 0x6ff6, 0xffff, 
+0xffff, 0xfdff, 0xffff, 0xffff, 0xffff, 0xffdf, 0xffff, 0x66ff, 0xffff, 
+0xffff, 0xf666, 0x6666, 0xff6f, 0xfdff, 0xffff, 0xffff, 0xffff, 0xffdf, 
+0xffff, 0xffff, 0xffff, 0xffff, 0x6ff6, 0xffff, 0xffff, 0xfdff, 0xffff, 
+0xffff, 0xffff, 0xffdd, 0xffff, 0xffff, 0xffff, 0xffff, 0x66ff, 0xffff, 
+0xffff, 0xddff, 0xffff, 0xffff, 0xffff, 0xfffd, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xf6ff, 0xff6f, 0xffff, 0xdfff, 0xffff, 0xffff, 0xffff, 0xdffd, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0x6ff6, 0xffff, 0xdffd, 0xffff, 
+0xffff, 0xffff, 0xddff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xdffd, 0xffff, 0xffff, 0xffff, 0xfdff, 0xffdf, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xdfdd, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffdd, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xfdff, 0xffdf, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xdffd, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xdffd, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xddff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffdf, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xfdff, 0xdfdd, 0xffff, 0xffff, 0xffff, 0xddff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xdffd, 0xffff, 0xffff, 0xffff, 0xffdd, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xddff, 0xdddf, 
+0xdddd, 0xdddd, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xdfdd, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 0xffff, 
+    0
+END
+
+IDD_DIALOG13 DLGINIT
+BEGIN
+    1008, 0x400, 69, 0
+0x0900, 0x4449, 0x5f43, 0x5247, 0x4449, 0x0131, 0x0000, 0x0a04, 0xff3d, 
+0x0007, 0x0000, 0x0000, 0x02bc, 0x0000, 0x0000, 0x0201, 0x2202, 0x7953, 
+0x7473, 0x6d65, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0015, "\377" 
+    0
+END
+
+
+//////////////////////////////////////////////////////////////////////////////
+//
+// Cursor
+//
+
+IDC_CURSOR1             CURSOR  DISCARDABLE     "RES\\CURSOR1.CUR"
+
+//////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE PRELOAD DISCARDABLE 
+BEGIN
+    IDR_MAINFRAME           "Split Windows Application\nSplit\nSplit Document\n\n\nSplit.Document\nSplit Document"
+END
+
+STRINGTABLE PRELOAD DISCARDABLE 
+BEGIN
+    AFX_IDS_APP_TITLE       "Split Windows Application"
+    AFX_IDS_IDLEMESSAGE     "Ready"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_INDICATOR_EXT        "EXT"
+    ID_INDICATOR_CAPS       "CAP"
+    ID_INDICATOR_NUM        "NUM"
+    ID_INDICATOR_SCRL       "SCRL"
+    ID_INDICATOR_OVR        "OVR"
+    ID_INDICATOR_REC        "REC"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_FILE_NEW             "Create a new document"
+    ID_FILE_OPEN            "Open an existing document"
+    ID_FILE_CLOSE           "Close the active document"
+    ID_FILE_SAVE            "Save the active document"
+    ID_FILE_SAVE_AS         "Save the active document with a new name"
+    ID_FILE_PAGE_SETUP      "Change the printing options"
+    ID_FILE_PRINT_SETUP     "Change the printer and printing options"
+    ID_FILE_PRINT           "Print the active document"
+    ID_FILE_PRINT_PREVIEW   "Display full pages"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_APP_ABOUT            "Display program information, version number and copyright"
+    ID_APP_EXIT             "Quit the application; prompts to save documents"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_FILE_MRU_FILE1       "Open this document"
+    ID_FILE_MRU_FILE2       "Open this document"
+    ID_FILE_MRU_FILE3       "Open this document"
+    ID_FILE_MRU_FILE4       "Open this document"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_NEXT_PANE            "Switch to the next window pane"
+    ID_PREV_PANE            "Switch back to the previous window pane"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_EDIT_CLEAR           "Erase the selection"
+    ID_EDIT_CLEAR_ALL       "Erase everything"
+    ID_EDIT_COPY            "Copy the selection and put it on the Clipboard"
+    ID_EDIT_CUT             "Cut the selection and put it on the Clipboard"
+    ID_EDIT_FIND            "Find the specified text"
+    ID_EDIT_PASTE           "Insert Clipboard contents"
+    ID_EDIT_REPEAT          "Repeat the last action"
+    ID_EDIT_REPLACE         "Replace specific text with different text"
+    ID_EDIT_SELECT_ALL      "Select the entire document"
+    ID_EDIT_UNDO            "Undo the last action"
+    ID_EDIT_REDO            "Redo the previously undone action"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_VIEW_TOOLBAR         "Show or hide the toolbar"
+    ID_VIEW_STATUS_BAR      "Show or hide the status bar"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    AFX_IDS_SCSIZE          "Change the window size"
+    AFX_IDS_SCMOVE          "Change the window position"
+    AFX_IDS_SCMINIMIZE      "Reduce the window to an icon"
+    AFX_IDS_SCMAXIMIZE      "Enlarge the window to full size"
+    AFX_IDS_SCNEXTWINDOW    "Switch to the next document window"
+    AFX_IDS_SCPREVWINDOW    "Switch to the previous document window"
+    AFX_IDS_SCCLOSE         "Close the active window and prompts to save the documents"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    AFX_IDS_SCRESTORE       "Restore the window to normal size"
+    AFX_IDS_SCTASKLIST      "Activate Task List"
+END
+
+
+#ifndef APSTUDIO_INVOKED
+////////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "res\split.rc2"  // non-App Studio edited resources
+
+#include "afxres.rc"  	// Standard components
+#include "afxprint.rc"	// printing/print preview resources
+
+/////////////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

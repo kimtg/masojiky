@@ -1,0 +1,27 @@
+CC= gcc
+CFLAGS= -g $(INCLUDE) 
+
+dbms : dbms.o database.o datafile.o btree.o qdcomm.o util.o
+
+qdcomm.o : qdcomm.c qdcomm.h
+	$(CC) -c $(CFLAGS) qdcomm.c
+
+btree.o : btree.c cdata.h ddldef.h ddltype.h qdcomm.h
+	$(CC) -c $(CFLAGS) btree.c
+
+database.o : database.c cdata.h ddldef.h ddltype.h  
+	$(CC) -c $(CFLAGS) database.c
+
+datafile.o : datafile.c cdata.h ddldef.h ddltype.h
+	$(CC) -c $(CFLAGS) datafile.c
+
+dbms.o : dbms.c cdata.h ddldef.h ddltype.h qdcomm.h
+	$(CC) -c $(CFLAGS) dbms.c
+
+util.o : util.c
+	$(CC) -c $(CFLAGS) util.c
+
+del :
+	\rm *.o
+
+

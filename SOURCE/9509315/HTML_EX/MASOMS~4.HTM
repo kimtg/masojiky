@@ -1,0 +1,49 @@
+<html>
+<head>
+<title> 월간 마소에 전하고 싶은 말</title>
+</head>
+<body bgcolor=#f0f0f0 text=#0000ff link=#ff0000 vlink=#ffff00 >
+<h1> <b>월간 마소에 전하고 싶은 말</b></h1>
+<hr><hr size=4>
+<form method=POST action="/cgi-bin/masomessage">
+이름 : <input type=text name="name" size=10><br>
+직업<ul>
+	<li><input type=radio name="jobs" value="student" checked> 학생
+	<li><input type=radio name="jobs" value="programmer"> 프로그래머
+	<li><input type=radio name="jobs" value="manager"> 경영자
+	<li><input type=radio name="jobs" value="other"> 기타
+	</ul>
+보유하고 있는 프로그램 종류<ul>
+	<li><input type=checkbox name="program" value="word processor"> 워드프로세서류
+	<li><input type=checkbox name="program" value="spread sheet"> 스프레드쉬트류
+	<li><input type=checkbox name="program" value="presentation"> 프리젠테이션류
+	<li><input type=checkbox name="program" value="graphics"> 그래픽 관련 프로그램
+	<li><input type=checkbox name="program" value="multimedia"> 멀티미디어 관련 프로그램
+	<li><input type=checkbox name="program" value="other"> 기타
+	</ul>
+사용하는 컴퓨터 : <select name="computer">
+<option value="286AT">286기종
+<option value="386SXDX">386기종
+<option value="486SXDX">486기종
+<option value="Pentium">펜티엄기종
+</select><p>
+갖추고 있는 주변 기기 : <select name="peripheral" size=5 multiple>
+<option value="cdrom"> CD-ROM Drive
+<option value="printer"> 프린터
+<option value="removable"> Removable 저장 매체
+<option value="sound"> 사운드 카드
+<option value="tvcard"> TV수신카드
+<option value="mpeg"> MPEG카드
+<option value="backup"> Backup 장비
+<option value="digitizer"> 디지타이져
+<option value="scanner"> 스케너
+</select><p>
+
+주제 : <input type=text name="subject" size=30><p>
+하고싶은 말<br>
+<textarea name="contents" rows=5 cols=50></textarea><p>
+<input type=submit value="내용을 전달합니다."><input type=reset value="내용을 초기화"><p>
+</form>
+<hr size = 3>
+<img src="images/up.gif"><a href="maso.html"> 월간 마소 홈페이지로 .. </a>
+</html>

@@ -1,0 +1,58 @@
+This file contains:
+- instructions on getting started
+- new features not covered in the book
+- bug reports
+
+                        INSTALLATION
+
+To install the software, on your hard disk:
+
+- go to your floppy disk
+- type INSTALL
+
+For example, if your drive b: is 3.5 inch, 
+        b:
+        install
+will create a directory c:\rend386 and load the disk contents into it.
+
+To create a different directory, add an argument to INSTALL:
+        b:
+        install d:\rend386
+would place the disk files on drive d:
+
+To check that everything is working, type
+        rend sample.wld
+to start REND386.  You may now start reading along in
+Virtual Reality Creations.
+
+                        NEW FEATURES
+This disk contains a new PLG file utility called PLGX.EXE.
+Look in the PLGUTILS directory for the manual and program.
+
+This version of REND386 includes a integrated head tracker
+pointer driver to support the Logitech 6D mouse.
+homebrew potentiometer head tracker.  Remember to add the -h
+option to the command line of REND386 before trying to use
+the head tracker!
+
+Logitech driver:
+The Logitech 6D mouse (also called the "Red Baron") is available
+as a developer's kit from Logitech.  It plugs into the serial port
+on your PC.  Mount one of the small triangles on top of your 
+headmount, facing up with the point away from the wires to the front.
+Mount the transmitter triange about 18" over your head facing down with
+the point forward.
+The driver can be used from COM1 or COM2.  Uncomment the appropriate
+line in the DEVICES.CFG file:
+
+headdev logitech1  0 0 0 0 0 0  # com1
+headdev logitech2  0 0 0 0 0 0  # com2
+
+After REND386 starts, move the head tracker a few times to start the 
+serial handskake.
+
+
+BUG REPORTS:
+
+<none so far>
+

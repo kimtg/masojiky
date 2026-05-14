@@ -1,0 +1,5 @@
+VIRTUAL.FRM
+MLIST.VBX
+ProjWinSize=140,620,248,215
+ProjWinShow=2
+IconForm="Form1"

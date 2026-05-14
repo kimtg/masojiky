@@ -1,0 +1,29 @@
+
+INCLUDE = -I/usr/include
+
+CC= gcc
+CFLAGS= -g $(INCLUDE) 
+
+dbinit : dbinit.o database.o datafile.o btree.o util.o
+
+dbinit.o : dbinit.c 
+	$(CC) -c $(CFLAGS) dbinit.c
+
+database.o : ../dbms/database.c ../dbms/cdata.h ../dbms/ddldef.h \
+	../dbms/ddltype.h 
+	$(CC) -c $(CFLAGS) ../dbms/database.c
+
+datafile.o : ../dbms/datafile.c ../dbms/cdata.h ../dbms/ddldef.h \
+	../dbms/ddltype.h
+	$(CC) -c $(CFLAGS) ../dbms/datafile.c
+
+btree.o : ../dbms/btree.c ../dbms/cdata.h ../dbms/ddldef.h \
+	../dbms/ddltype.h ../dbms/qdcomm.h
+	$(CC) -c $(CFLAGS) ../dbms/btree.c
+
+util.o : ../dbms/util.c
+	$(CC) -c $(CFLAGS) ../dbms/util.c
+
+del :
+	\rm -r *.o
+

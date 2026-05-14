@@ -1,0 +1,27 @@
+NALFONTDIR	=	..
+NALFONTOBJS	=	$(NALFONTDIR)/nalfont.o
+FONTS		=	$(NALFONTDIR)/font/naltang.font
+
+CFLAGS 	= -g\
+	  -D_NO_PROTO\
+	  -I$(NALFONTDIR)
+
+OUTPUT_OPTION=	-o $*.o
+
+LIBS	= /usr/lib/debug/malloc.o\
+	  -lXm -lXt -lX11
+
+PROGRAM	=	naltest
+
+$(PROGRAM) :  naltest.o $(NALFONTOBJS)
+		$(CC) $(CFLAGS) naltest.o $(NALFONTOBJS) $(LIBS) -o $(PROGRAM)
+$(NALFONTOBJS):	$(FONTS)
+	$(COMPILE.c) $< $(OUTPUT_OPTION)
+
+.c.o:	$(FONTS)
+	$(COMPILE.c) $< $(OUTPUT_OPTION)
+
+clean:
+	rm -f $(NALFONTOBJS)
+	rm -f *.o
+	rm -f core

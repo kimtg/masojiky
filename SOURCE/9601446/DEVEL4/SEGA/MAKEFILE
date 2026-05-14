@@ -1,0 +1,12 @@
+..\sega.lib: sgsppt.obj timer.obj glovdelh.obj
+	del ..\sega.lib
+	tlib ..\sega +sgsppt +timer +glovdelh
+
+sgsppt.obj: sgsppt.c ../include/segasupp.h
+	tcc -c -ml sgsppt
+
+timer.obj: timer.c
+	tcc -c -ml timer
+
+glovdelh.obj: glovdelh.asm
+	tcc -c -ml glovdelh.asm

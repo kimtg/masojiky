@@ -1,0 +1,5 @@
+ITEMPIC.FRM
+D:\WIN31\SYSTEM\MLIST.VBX
+ProjWinSize=66,732,248,215
+ProjWinShow=2
+IconForm="Form1"

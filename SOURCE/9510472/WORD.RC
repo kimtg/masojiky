@@ -1,0 +1,88 @@
+#include <owl\window.rh>
+#include <owl\inputdia.rc>
+#include <owl\owlapp.rc>
+#include <owl\printer.rh>
+#include <owl\printer.rc>
+
+#define EDIT_MENU           0x100
+
+#define IDM_FILENEW         0x101
+#define IDM_FILEOPEN        0x102
+#define IDM_FILESAVE        0x103
+#define IDM_FILESAVEAS      0x104
+#define IDM_FILEPRINT       0x105
+#define IDM_FILEPREVIEW     0x106
+#define IDM_FILESETUP       0x107
+#define IDM_FILEEXIT        0x108
+#define IDM_EDITCUT         0x111
+#define IDM_EDITCOPY			 0x112
+#define IDM_EDITPASTE		 0x113
+#define IDM_SEARCHFIND      0x121
+#define IDM_SEARCHREPLACE   0x122
+#define IDM_SEARCHFINDNEXT  0x123
+#define IDM_SEARCHGOTOLINE  0x124
+#define IDM_FONTCHANGE      0x131
+#define IDM_FONTFOURGROUND  0x132
+#define IDM_FONTBACKGROUND  0x133
+#define IDM_PICTUREINSERT   0x141
+#define IDM_PICTUREOFF      0x142
+
+
+EDIT_MENU menu
+{
+  popup "&File"
+  {
+	 menuitem "&New",        IDM_FILENEW
+	 menuitem "&Open",   	 IDM_FILEOPEN
+	 menuitem "&Save", 		 IDM_FILESAVE
+	 menuitem "Save &As", 	 IDM_FILESAVEAS
+	 menuitem separator
+	 menuitem "&Print File", IDM_FILEPRINT
+	 menuitem "Pre&View",    IDM_FILEPREVIEW
+	 menuitem "P&rint Setup",IDM_FILESETUP
+	 menuitem separator
+	 menuitem "E&xit", 		 IDM_FILEEXIT
+  }
+  popup "&Edit"
+  {
+	 menuitem "Cu&t",        IDM_EDITCUT
+	 menuitem "&Copy",       IDM_EDITCOPY
+	 menuitem "&Paste",      IDM_EDITPASTE
+  }
+  popup "&Search"
+  {
+	 menuitem "&Find",       IDM_SEARCHFIND
+	 menuitem "&Replace",    IDM_SEARCHREPLACE
+	 menuitem "Find &Next",  IDM_SEARCHFINDNEXT
+	 menuitem "&Goto Line",  IDM_SEARCHGOTOLINE
+  }
+  popup "F&ont"
+  {
+	 menuitem "&Changes Fonts", IDM_FONTCHANGE
+	 menuitem "&Fourground Color", IDM_FONTFOURGROUND
+	 menuitem "&Background Color", IDM_FONTBACKGROUND
+  }
+  popup "&Picture"
+  {
+	 menuitem "&Insert Picture", IDM_PICTUREINSERT
+	 menuitem "&Picture off" , IDM_PICTUREOFF
+  }
+}
+
+IDM_FILENEW          bitmap "new.bmp"
+IDM_FILEOPEN         bitmap "open.bmp"
+IDM_FILESAVE         bitmap "save.bmp"
+IDM_FILEPRINT        bitmap "print.bmp"
+IDM_FILEPREVIEW      bitmap "pre.bmp"
+IDM_EDITCUT          bitmap "cut.bmp"
+IDM_EDITCOPY         bitmap "copy.bmp"
+IDM_EDITPASTE        bitmap "paste.bmp"
+IDM_SEARCHFIND       bitmap "find.bmp"
+IDM_SEARCHREPLACE    bitmap "replace.bmp"
+IDM_SEARCHFINDNEXT   bitmap "next.bmp"
+IDM_SEARCHGOTOLINE   bitmap "goto.bmp"
+IDM_FONTCHANGE       bitmap "font.bmp"
+IDM_FONTFOURGROUND   bitmap "for.bmp"
+IDM_FONTBACKGROUND   bitmap "back.bmp"
+IDM_PICTUREINSERT    bitmap "pic1.bmp"
+IDM_PICTUREOFF       bitmap "pic2.bmp"

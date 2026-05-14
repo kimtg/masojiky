@@ -1,0 +1,32 @@
+
+ Volume in drive D is KTK        
+ Volume Serial Number is 4064-16F1
+ Directory of D:\VRKIT2\DEVEL4
+
+.            <DIR>         09-20-95  11:35p
+..           <DIR>         09-20-95  11:35p
+DOC          <DIR>         09-20-95  11:35p
+INCLUDE      <DIR>         09-20-95  11:35p
+INT          <DIR>         09-20-95  11:35p
+SEGA         <DIR>         09-20-95  11:35p
+SUPP         <DIR>         09-20-95  11:35p
+USERINIT     <DIR>         09-20-95  11:35p
+ANIM     C           2,920 09-02-92   6:10p
+COLORMAP C           4,961 09-02-92   6:12p
+CURSORS  C           7,198 09-16-92   3:57p
+DEMO4    C          20,902 09-29-92   9:29a
+DRV      LIB         3,072 09-27-92   2:09p
+GLOVEPTR C           4,531 09-21-92  11:12a
+HDMANIP  C           7,071 09-21-92  11:12a
+KEYBOARD C          29,104 09-27-92   2:17p
+MAKEFILE             4,280 09-29-92   9:39a
+MOUSEPTR C           3,553 09-21-92  11:12a
+REND386  LIB        47,616 09-29-92   9:33a
+RENDER   C          15,851 09-24-92   2:47p
+SEGA     LIB         9,728 09-27-92   2:07p
+SUPP     LIB        28,672 09-29-92   9:31a
+USERINT  LIB         4,096 09-27-92   2:07p
+WORLD    C          23,833 09-24-92   2:47p
+DEVEL4   TXT             0 11-05-95  10:16p
+       25 file(s)        217,388 bytes
+                       1,548,288 bytes free

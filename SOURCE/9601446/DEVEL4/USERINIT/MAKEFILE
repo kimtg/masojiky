@@ -1,0 +1,10 @@
+..\userint.lib: userint.obj joystick.obj
+	del ..\userint.lib
+	tlib ..\userint +userint +joystick
+
+userint.obj: userint.c ../include/userint.h ../include/rend386.h \
+		../include/pointer.h ../include/cursor.h
+	tcc -c -ml userint
+
+joystick.obj: joystick.c ../include/userint.h
+	tcc -c -ml joystick

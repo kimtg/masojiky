@@ -1,0 +1,72 @@
+
+# $Log: qservermakef,v $
+# Revision 1.1  1995/11/06  06:03:13  satan
+# Initial revision
+#
+
+INCLUDE = -I/usr/include
+
+CC= gcc
+CFLAGS= -g $(INCLUDE) 
+
+qserver : qserver.o dbfunc.o misc.o qsqdcomm.o qscqcomm.o wclause.o \
+	  TF_wclause.o descriptor.o
+	$(CC) -c $(CFLAGS) qscqcomm.c
+	gcc   qserver.o dbfunc.o misc.o qsqdcomm.o qscqcomm.o \
+		wclause.o TF_wclause.o descriptor.o -o qserver
+
+qserver.o : qserver.c 
+	$(CC) -c $(CFLAGS) qserver.c
+
+dbfunc.o : dbfunc.c 
+	$(CC) -c $(CFLAGS) dbfunc.c
+
+misc.o : misc.c 
+	$(CC) -c $(CFLAGS) misc.c
+
+qsqdcomm.o : qsqdcomm.c ../dbms/qdcomm.h
+	$(CC) -c $(CFLAGS) qsqdcomm.c
+
+qscqcomm.o : qscqcomm.c cqcomm.h
+	$(CC) -c $(CFLAGS) qscqcomm.c
+
+wclause.o : wclause.c descriptor.h
+	$(CC) -c $(CFLAGS) wclause.c
+
+TF_wclause.o : TF_wclause.c descriptor.h
+	$(CC) -c $(CFLAGS) TF_wclause.c
+
+descriptor.o : descriptor.c descriptor.h
+	$(CC) -c $(CFLAGS) descriptor.c
+
+uqserver : qserver.o dbfunc.o misc.o qsqdcomm.o qscqcomm.o wclause.o \
+		TF_wclause.o descriptor.o
+	$(CC) -c -DUNIXCLIENT $(CFLAGS) qscqcomm.c
+	gcc   qserver.o dbfunc.o misc.o qsqdcomm.o qscqcomm.o \
+		wclause.o TF_wclause.o descriptor.o -o uqserver
+	\cp uqserver ../unixclient/qserver
+
+del :
+	\rm -f *.o
+	\rm -f *.bak
+
+ci :
+	ci TF_wclause.c dbfunc.c misc.c qserver.c	
+	ci qscqcomm.c descriptor.c qsqdcomm.c wclause.c
+	ci cqcomm.h descriptor.h
+
+co :
+	co TF_wclause.c dbfunc.c misc.c qserver.c
+	co qscqcomm.c descriptor.c qsqdcomm.c wclause.c
+	co cqcomm.h descriptor.h
+
+lco :
+	co -l TF_wclause.c dbfunc.c misc.c qserver.c
+	co -l qscqcomm.c descriptor.c qsqdcomm.c wclause.c
+	co -l cqcomm.h descriptor.h
+
+cimake :
+	cp Makefile qservermakef
+	ci qservermakef
+
+

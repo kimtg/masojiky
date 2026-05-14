@@ -1,0 +1,7 @@
+EXAM6-1.FRM
+C:\WINDOWS\SYSTEM\CMDIALOG.VBX
+ProjWinSize=156,349,248,215
+ProjWinShow=2
+Title="CTL3D"
+ExeName="CTL3D.EXE"
+Path="D:\TMP"

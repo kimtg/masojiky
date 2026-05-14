@@ -1,0 +1,182 @@
+<리스트 1>
+01:class CNetmagicView : public CScrollView // 스크롤로부터 상속 
+02:{
+03:   ...
+04:   ...
+05:protected:
+06:   //{{AFX_MSG(CNetmagicView)
+07: afx_msg LONG OnAsyncSelect(UINT wParam, LONG lParam); 
+08:   //비동기 함수로 요청한 결과를 받을 수 있는 부분의 선언 
+09: afx_msg LONG OnAsyncGetHostByName(UINT wParam, LONG lParam);
+10:   //이름을 비동기로 얻는 함수를 호출했을 때 불리는 함수의 선언
+11:   //}}AFX_MSG
+12: DECLARE_MESSAGE_MAP()
+13:};
+
+
+<리스트 2>
+01:IMPLEMENT_DYNCREATE(CNetmagicView, CScrollView)
+02:   ...
+03:   ...
+04:LONG CNetmagicView :: 
+05:   OnAsyncGetHostByName(UINT wParam, LONG lParam)
+06:{ 
+07:   //비동기 함수인 WSAAsyncGetHosByName의 
+08:   // 실행에 대한 결과가 왔을 경우 불려지는 함수
+09: CNetmagicDoc *pDoc = GetDocument();
+10: if( WSAGETASYNCERROR(lParam) != 0){
+11:  CString string;
+12:  char pszMessage[100];  //에러가 발생할 경우 에러 번호를 확인 
+13:  wsprintf(pszMessage, "호스트 이름을 얻는 중 에러가 발생했다. 
+14:            에러 번호는 %d",WSAGETASYNCERROR(lParam));
+15:  string = pszMessage;
+16:  pDoc->pStatus->SetPaneText(0,string);
+17: }
+18: else {
+19:   //비동기로 이름을 사용해 IP 주소를 요청 후 결과가 넘어온 경우 
+20:  POSITION pos;  
+21:  Object     *obj;
+22:  pos = pDoc->list->FindIndex(pDoc->using); 
+23:   //지금 소켓을 사용하고 있는 오브젝트의 인덱스 
+24:  if(pos != NULL) {
+25:   obj = (Object *)pDoc->list->GetAt(pos);
+26:   //인덱스에서 오브젝트의 포인터를 얻음
+27:   obj->m_phostent = (PHOSTENT)obj->m_lpszHostEntryBuf;  
+28:   //얻어 온 내용을 저장
+29:   memcpy(&(obj->m_in),obj->m_phostent->h_addr_list[0],4); 
+30:   //인터넷 순서의 내용으로 저장
+31:   memcpy(&(obj->m_addr.sin_addr.s_addr),&(obj->m_in),4); 
+32:   //구조체의 내용도 바꿔 줌 
+33:   obj->SConnect((HANDLE)m_hWnd,pDoc);   //연결 한다. 
+34:   }
+35:}
+36:return 0L;
+37:}
+38:
+39:///////////////////////////////////////////////////////////////////////////////
+40:* 이 부분은 비동기 함수인 WSAAsyncGetHostByName()을 실행시킨 후 결과가 왔을 경우 불려지는  함수로
+써    지금   소켓을    사용하는   객체의    포인터를   얻어서    주소를   세팅하고    연결을   한
+다.*//////////////////////////////////////////////////////////////////////////
+41:LONG CNetmagicView : nAsyncSelect(UINT wParam, LONG lParam)
+42:    //비동기로 메시지를 받음 
+43:{
+44: CString string; 
+45: char pszMessage[1024];  //메시지를 표시할 버퍼
+46: static char pBuf[1024]; //수신과 송신의 사용될 버퍼
+47: int        bytesRecv;   //수신 받은 데이터 크기
+48: int        nError ;     //에러 번호
+49: int        ResHeader;   //response 헤더의 길이 
+50: POSITION   pos;    
+51: Object      *obj;
+52:
+53: CClientDC dc(this);   //클라이언트 영역에 대한 DC를 얻음
+54: CWindowDC wnddc(GetParentFrame());   //윈도우 DC를 얻음
+55: CNetmagicDoc* pDoc = GetDocument();
+56: if(pDoc->list == NULL) return 0L;
+57: if((pos = pDoc->list->FindIndex(pDoc->using)))
+58:   //지금 소켓을 사용하는 오브젝트의 위치 
+59:  obj =(Object *)pDoc->list->GetAt(pos);
+60:   // 위치로 오브젝트 포인터를 얻음 
+61: else return 0l;
+62:   ...
+63:   ...
+64:}
+<리스트 3>
+01:#define HOST_NAME_LEN (50)
+02:   //Socket 윈도우
+03:class Socket : public CWnd
+04:{
+05:   //Construction
+06: public:
+07:  Socket(); 
+08:   //Attributes
+09: public:
+10:  SOCKET m_s;         //소켓 
+11:  SOCKADDR_IN m_addr; //소켓에서 사용하는 주소 
+12:  IN_ADDR  m_in; 
+13:   //인터넷에서 사용하는 인터넷 순서의 주소 
+14:  HANDLE m_hGetHostByName;
+15:   //IP 주소를 얻는 함수에서 돌려주는 핸들 
+16:   PHOSTENT m_phostent; 
+17:   //이름으로 IP 주소를 얻을 때 사용하는 구조체 
+18:   char m_lpszHostEntryBuf[MAXGETHOSTSTRUCT]; 
+19:   //IP 주소를 얻을 때 버퍼와 얻을 수 있는 최대 크기 
+20:   char m_lpszHostName[HOST_NAME_LEN]; //이름을 저장하는 곳 
+21:   char m_lpszMessage[100];  //메시지를 표시하기 위해 사용하는 버퍼 
+22:   int  nByteSent;         //보내지는 바이트 
+23:   int  nError;            //에러 코드를 표시하는 변수 
+24: public:
+25:   SOCKET SCreate(void);   //소켓을 생성함 
+26:   void SGetHostByName(char* m_lpszHostName,
+27:             HANDLE m_hWnd, CNetmagicDoc *pDoc);
+28:   //비동기로 IP 주소를 얻음
+29:   int  SWSACancelAsyncRequest(void ); 
+30:   //함수 호출에 대한 취소하는 함수
+31:   void SSetAddr(CString m_stringIP,CString m_stringPort);  
+32:   void SConnect(HANDLE  m_hWnd,CNetmagicDoc *pDoc);  
+33:   int  SSend(CString url,CNetmagicDoc *pDoc); 
+34:   //소켓을 사용해 데이터를 전송 
+35:   ...
+36:   ...
+37:};
+38:
+<리스트 4>-----------------------------------
+01:void Socket::SGetHostByName(char *m_lpszHostName,
+02:     HANDLE m_hWnd,CNetmagicDoc *pDoc)  
+03:   //비동기로 이름을 갖고 IP를 얻어내는 함수 
+04:{
+05: if((m_hGetHostByName = WSAAsyncGetHostByName((HWND)m_hWnd,
+06:       WM_USER+2, m_lpszHostName, m_lpszHostEntryBuf,
+07:      MAXGETHOSTSTRUCT)) ==0)   
+08:   //윈속 함수 결과는 VIEW에 있는 OnAsyncGetHostByName 옴 
+09: {
+10:  nError = WSAGetLastError());
+11:  wsprintf(m_lpszMessage,"호스트 이름을 얻는중 에러가 발생했다. 
+12:                        에러 번호는 %d ",nError);
+13:      //에러 경우 처리 
+14:  pDoc->pStatus->SetPaneText(0,m_lpszMessage);
+15: }
+16:}
+17:
+18:int Socket::SWSACancelAsyncRequest()  
+19:   //비동기 함수 호출 후 취소할 때 사용 
+20:{
+21: return WSACancelAsyncRequest(m_hGetHostByName);
+22:}
+23:
+24:void Socket::SSetAddr(CString m_stringIP,CString m_stringPort) 
+25:   //일반적인 주소를 지정 
+26:{
+27:  m_addr.sin_family = AF_INET;  
+28:   //인터넷에서 사용하는 TCP/IP를 의미 
+29:  m_addr.sin_port = htons(atoi(m_stringPort)); 
+30:   //다이얼로그에서 얻은 포트 번호를 세팅 
+31:  m_addr.sin_addr.s_addr = inet_addr(m_stringIP); 
+32:   //아직은 의미 없는 IP 주소를 세팅 
+33:  memcpy(&m_in,&m_addr.sin_addr.s_addr,4); 
+34:   //커넥트에서 사용할 m_in에 카피 
+35:}
+36:void Socket::SConnect(HANDLE m_hWnd,CNetmagicDoc *pDoc) 
+37:   //소켓을 서버와 연결. 꼭 주소가 얻어진 다음에 할 수 있다. 
+38:{
+39: if(WSAAsyncSelect(m_s, (HWND)m_hWnd,
+40:   WM_USER + 1,FD_CONNECT) == SOCKET_ERROR) {
+41:   //비동기 함수의 에러 체크 
+42: pDoc->pStatus->SetPaneText(0,"서버와 연결중 에러가 발생했다.");
+43: }
+44: else{
+45:   LINGER ling;   ling.l_onoff = 1; 
+46:   ling.l_linger = 1;
+47:   setsockopt(m_s,SOL_SOCKET, SO_LINGER,
+48:             (LPSTR)&ling, sizeof(ling));
+49:   if(connect(m_s,(LPSOCKADDR)&(m_addr),
+50:     sizeof(m_addr)) == SOCKET_ERROR) {
+51:     //윈속의 커넥트 함수 
+52:      int nError = WSAGetLastError();
+53:      if(nError != WSAEWOULDBLOCK)     //에러 체크 
+54:       pDoc->pStatus->SetPaneText(0,"서버와 연결을 시도중 
+55:              에러가 발생했다. 에러 번호는 %d", nError);
+56:    }
+57:  }
+58:}
+

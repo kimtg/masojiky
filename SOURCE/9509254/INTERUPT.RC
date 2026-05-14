@@ -1,0 +1,13 @@
+#define IDM_INSTALL     101
+#define IDM_DEINSTALL	102
+#define IDM_QUIT		103
+
+ESCMENU MENU 
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&Install",		IDM_INSTALL
+        MENUITEM "&Deinstall",		IDM_DEINSTALL
+        MENUITEM "&Quit",			IDM_QUIT
+    END
+END

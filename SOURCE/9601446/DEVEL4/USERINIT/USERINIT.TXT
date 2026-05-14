@@ -1,0 +1,13 @@
+
+ Volume in drive D is KTK        
+ Volume Serial Number is 4064-16F1
+ Directory of D:\VRKIT2\DEVEL4\USERINIT
+
+.            <DIR>         09-20-95  11:35p
+..           <DIR>         09-20-95  11:35p
+JOYSTICK C           3,922 09-06-92   2:57p
+MAKEFILE               306 08-26-92  11:27a
+USERINT  C           3,098 09-21-92   9:40a
+USERINIT TXT             0 11-05-95  10:52p
+        6 file(s)          7,326 bytes
+                       1,515,520 bytes free

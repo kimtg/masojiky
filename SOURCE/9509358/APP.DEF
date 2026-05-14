@@ -1,0 +1,18 @@
+NAME	     SPRITES
+
+DESCRIPTION  'Microsoft Windows Application'
+
+EXETYPE      WINDOWS
+
+STUB	     'WINSTUB.EXE'
+
+CODE	     PRELOAD MOVEABLE
+DATA	     PRELOAD MOVEABLE MULTIPLE
+
+HEAPSIZE     4096
+STACKSIZE    8000
+
+EXPORTS
+	MainWndProc     @1
+    AboutDlgProc    @2
+    SpriteDlgProc   @3

@@ -1,0 +1,17500 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1009
+  9
+$INSBASE
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$EXTMIN
+ 10
+-1.8
+ 20
+0.5
+ 30
+0.0
+  9
+$EXTMAX
+ 10
+44.1
+ 20
+30.007665
+ 30
+0.0
+  9
+$LIMMIN
+ 10
+0.0
+ 20
+0.0
+  9
+$LIMMAX
+ 10
+40.0
+ 20
+29.0
+  9
+$ORTHOMODE
+ 70
+     0
+  9
+$REGENMODE
+ 70
+     1
+  9
+$FILLMODE
+ 70
+     1
+  9
+$QTEXTMODE
+ 70
+     0
+  9
+$MIRRTEXT
+ 70
+     1
+  9
+$DRAGMODE
+ 70
+     2
+  9
+$LTSCALE
+ 40
+1.0
+  9
+$OSMODE
+ 70
+     0
+  9
+$ATTMODE
+ 70
+     1
+  9
+$TEXTSIZE
+ 40
+0.7
+  9
+$TRACEWID
+ 40
+0.05
+  9
+$TEXTSTYLE
+  7
+TEXT
+  9
+$CLAYER
+  8
+ARC
+  9
+$CELTYPE
+  6
+BYLAYER
+  9
+$CECOLOR
+ 62
+     5
+  9
+$DIMSCALE
+ 40
+1.0
+  9
+$DIMASZ
+ 40
+0.0
+  9
+$DIMEXO
+ 40
+0.25
+  9
+$DIMDLI
+ 40
+1.0
+  9
+$DIMRND
+ 40
+0.0
+  9
+$DIMDLE
+ 40
+0.5
+  9
+$DIMEXE
+ 40
+0.5
+  9
+$DIMTP
+ 40
+0.005
+  9
+$DIMTM
+ 40
+0.002
+  9
+$DIMTXT
+ 40
+0.5
+  9
+$DIMCEN
+ 40
+0.5
+  9
+$DIMTSZ
+ 40
+0.25
+  9
+$DIMTOL
+ 70
+     0
+  9
+$DIMLIM
+ 70
+     0
+  9
+$DIMTIH
+ 70
+     0
+  9
+$DIMTOH
+ 70
+     0
+  9
+$DIMSE1
+ 70
+     0
+  9
+$DIMSE2
+ 70
+     0
+  9
+$DIMTAD
+ 70
+     1
+  9
+$DIMZIN
+ 70
+     4
+  9
+$DIMBLK
+  1
+
+  9
+$DIMASO
+ 70
+     1
+  9
+$DIMSHO
+ 70
+     1
+  9
+$DIMPOST
+  1
+
+  9
+$DIMAPOST
+  1
+
+  9
+$DIMALT
+ 70
+     0
+  9
+$DIMALTD
+ 70
+     2
+  9
+$DIMALTF
+ 40
+25.4
+  9
+$DIMLFAC
+ 40
+1.0
+  9
+$DIMTOFL
+ 70
+     0
+  9
+$DIMTVP
+ 40
+0.0
+  9
+$DIMTIX
+ 70
+     1
+  9
+$DIMSOXD
+ 70
+     1
+  9
+$DIMSAH
+ 70
+     0
+  9
+$DIMBLK1
+  1
+
+  9
+$DIMBLK2
+  1
+
+  9
+$DIMSTYLE
+  2
+*UNNAMED
+  9
+$DIMCLRD
+ 70
+     1
+  9
+$DIMCLRE
+ 70
+     5
+  9
+$DIMCLRT
+ 70
+     3
+  9
+$DIMTFAC
+ 40
+0.5
+  9
+$DIMGAP
+ 40
+0.09
+  9
+$LUNITS
+ 70
+     2
+  9
+$LUPREC
+ 70
+     3
+  9
+$SKETCHINC
+ 40
+0.1
+  9
+$FILLETRAD
+ 40
+0.0
+  9
+$AUNITS
+ 70
+     0
+  9
+$AUPREC
+ 70
+     0
+  9
+$MENU
+  1
+acad
+  9
+$ELEVATION
+ 40
+0.0
+  9
+$PELEVATION
+ 40
+0.0
+  9
+$THICKNESS
+ 40
+0.0
+  9
+$LIMCHECK
+ 70
+     0
+  9
+$BLIPMODE
+ 70
+     0
+  9
+$CHAMFERA
+ 40
+0.0
+  9
+$CHAMFERB
+ 40
+0.0
+  9
+$SKPOLY
+ 70
+     0
+  9
+$TDCREATE
+ 40
+2448706.804134606
+  9
+$TDUPDATE
+ 40
+2448781.589780903
+  9
+$TDINDWG
+ 40
+0.6708101852
+  9
+$TDUSRTIMER
+ 40
+0.6708101852
+  9
+$USRTIMER
+ 70
+     1
+  9
+$ANGBASE
+ 50
+0.0
+  9
+$ANGDIR
+ 70
+     0
+  9
+$PDMODE
+ 70
+     3
+  9
+$PDSIZE
+ 40
+-5.0
+  9
+$PLINEWID
+ 40
+0.0
+  9
+$COORDS
+ 70
+     2
+  9
+$SPLFRAME
+ 70
+     0
+  9
+$SPLINETYPE
+ 70
+     6
+  9
+$SPLINESEGS
+ 70
+     8
+  9
+$ATTDIA
+ 70
+     0
+  9
+$ATTREQ
+ 70
+     1
+  9
+$HANDLING
+ 70
+     0
+  9
+$HANDSEED
+  5
+0
+  9
+$SURFTAB1
+ 70
+     6
+  9
+$SURFTAB2
+ 70
+     6
+  9
+$SURFTYPE
+ 70
+     6
+  9
+$SURFU
+ 70
+     6
+  9
+$SURFV
+ 70
+     6
+  9
+$UCSNAME
+  2
+
+  9
+$UCSORG
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSXDIR
+ 10
+1.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSYDIR
+ 10
+0.0
+ 20
+1.0
+ 30
+0.0
+  9
+$PUCSNAME
+  2
+
+  9
+$PUCSORG
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSXDIR
+ 10
+1.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSYDIR
+ 10
+0.0
+ 20
+1.0
+ 30
+0.0
+  9
+$USERI1
+ 70
+     0
+  9
+$USERI2
+ 70
+     0
+  9
+$USERI3
+ 70
+     0
+  9
+$USERI4
+ 70
+     0
+  9
+$USERI5
+ 70
+     0
+  9
+$USERR1
+ 40
+0.0
+  9
+$USERR2
+ 40
+0.0
+  9
+$USERR3
+ 40
+0.0
+  9
+$USERR4
+ 40
+0.0
+  9
+$USERR5
+ 40
+0.0
+  9
+$WORLDVIEW
+ 70
+     1
+  9
+$SHADEDGE
+ 70
+     3
+  9
+$SHADEDIF
+ 70
+    70
+  9
+$TILEMODE
+ 70
+     1
+  9
+$MAXACTVP
+ 70
+    16
+  9
+$PINSBASE
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PLIMCHECK
+ 70
+     0
+  9
+$PEXTMIN
+ 10
+1.000000E+20
+ 20
+1.000000E+20
+ 30
+1.000000E+20
+  9
+$PEXTMAX
+ 10
+-1.000000E+20
+ 20
+-1.000000E+20
+ 30
+-1.000000E+20
+  9
+$PLIMMIN
+ 10
+0.0
+ 20
+0.0
+  9
+$PLIMMAX
+ 10
+40.0
+ 20
+29.0
+  9
+$UNITMODE
+ 70
+     0
+  9
+$VISRETAIN
+ 70
+     0
+  9
+$PLINEGEN
+ 70
+     0
+  9
+$PSLTSCALE
+ 70
+     0
+  9
+$TREEDEPTH
+ 70
+  3020
+  9
+$DWGCODEPAGE
+  3
+ascii
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+VPORT
+ 70
+     2
+  0
+VPORT
+  2
+*ACTIVE
+ 70
+     0
+ 10
+0.0
+ 20
+0.0
+ 11
+1.0
+ 21
+1.0
+ 12
+20.092237
+ 22
+14.530488
+ 13
+0.0
+ 23
+0.0
+ 14
+0.05
+ 24
+0.05
+ 15
+0.0
+ 25
+0.0
+ 16
+0.0
+ 26
+0.0
+ 36
+1.0
+ 17
+0.0
+ 27
+0.0
+ 37
+0.0
+ 40
+32.222222
+ 41
+1.395556
+ 42
+50.0
+ 43
+0.0
+ 44
+0.0
+ 50
+0.0
+ 51
+0.0
+ 71
+     0
+ 72
+  1000
+ 73
+     1
+ 74
+     0
+ 75
+     0
+ 76
+     0
+ 77
+     0
+ 78
+     0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LTYPE
+ 70
+     1
+  0
+LTYPE
+  2
+CONTINUOUS
+ 70
+    64
+  3
+Solid line
+ 72
+    65
+ 73
+     0
+ 40
+0.0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LAYER
+ 70
+     8
+  0
+LAYER
+  2
+0
+ 70
+    64
+ 62
+     7
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+BORDER
+ 70
+    64
+ 62
+     7
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+SHADOW
+ 70
+    64
+ 62
+     1
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+BACKGROUND
+ 70
+    64
+ 62
+     5
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+LOGO
+ 70
+    64
+ 62
+     7
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+INSTRUCTIONS
+ 70
+    64
+ 62
+     7
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+CIRCLE
+ 70
+    64
+ 62
+     2
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+ARC
+ 70
+    64
+ 62
+     6
+  6
+CONTINUOUS
+  0
+ENDTAB
+  0
+TABLE
+  2
+STYLE
+ 70
+     3
+  0
+STYLE
+  2
+STANDARD
+ 70
+     0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+     0
+ 42
+1.0
+  3
+txt
+  4
+
+  0
+STYLE
+  2
+EURO
+ 70
+    64
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+     0
+ 42
+0.2
+  3
+euro____.pfb
+  4
+
+  0
+STYLE
+  2
+TEXT
+ 70
+    64
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+     0
+ 42
+0.7
+  3
+SIMPLEX.SHX
+  4
+
+  0
+ENDTAB
+  0
+TABLE
+  2
+VIEW
+ 70
+     0
+  0
+ENDTAB
+  0
+TABLE
+  2
+UCS
+ 70
+     0
+  0
+ENDTAB
+  0
+TABLE
+  2
+APPID
+ 70
+     2
+  0
+APPID
+  2
+ACAD
+ 70
+    64
+  0
+APPID
+  2
+AUTOCAD_POSTSCRIPT_FIGURE
+ 70
+    64
+  0
+ENDTAB
+  0
+TABLE
+  2
+DIMSTYLE
+ 70
+     0
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+BLOCK
+  8
+0
+  2
+ADESK2
+ 70
+    64
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+ADESK2
+  0
+POLYLINE
+  8
+0
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+   100
+1002
+}
+  0
+VERTEX
+  8
+0
+ 10
+1.0
+ 20
+0.8
+ 30
+0.0
+  0
+VERTEX
+  8
+0
+ 10
+1.5
+ 20
+0.0
+ 30
+0.0
+  0
+VERTEX
+  8
+0
+ 10
+0.5
+ 20
+0.0
+ 30
+0.0
+  0
+SEQEND
+  8
+0
+  0
+POLYLINE
+  8
+0
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+   100
+1002
+}
+  0
+VERTEX
+  8
+0
+ 10
+0.3
+ 20
+0.0
+ 30
+0.0
+  0
+VERTEX
+  8
+0
+ 10
+0.4
+ 20
+0.0
+ 30
+0.0
+  0
+VERTEX
+  8
+0
+ 10
+0.9
+ 20
+1.0
+ 30
+0.0
+  0
+VERTEX
+  8
+0
+ 10
+1.1
+ 20
+1.0
+ 30
+0.0
+  0
+VERTEX
+  8
+0
+ 10
+1.6
+ 20
+0.0
+ 30
+0.0
+  0
+VERTEX
+  8
+0
+ 10
+1.7
+ 20
+0.0
+ 30
+0.0
+  0
+VERTEX
+  8
+0
+ 10
+1.0
+ 20
+1.3
+ 30
+0.0
+  0
+SEQEND
+  8
+0
+  0
+POLYLINE
+  8
+0
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+   100
+1002
+}
+  0
+VERTEX
+  8
+0
+ 10
+1.0
+ 20
+1.8
+ 30
+0.0
+  0
+VERTEX
+  8
+0
+ 10
+1.9
+ 20
+0.0
+ 30
+0.0
+  0
+VERTEX
+  8
+0
+ 10
+1.8
+ 20
+0.0
+ 30
+0.0
+  0
+VERTEX
+  8
+0
+ 10
+1.1
+ 20
+1.5
+ 30
+0.0
+  0
+VERTEX
+  8
+0
+ 10
+0.9
+ 20
+1.5
+ 30
+0.0
+  0
+VERTEX
+  8
+0
+ 10
+0.2
+ 20
+0.0
+ 30
+0.0
+  0
+VERTEX
+  8
+0
+ 10
+0.1
+ 20
+0.0
+ 30
+0.0
+  0
+SEQEND
+  8
+0
+  0
+POLYLINE
+  8
+0
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+   100
+1002
+}
+  0
+VERTEX
+  8
+0
+ 10
+2.0
+ 20
+2.0
+ 30
+0.0
+  0
+VERTEX
+  8
+0
+ 10
+1.2
+ 20
+2.0
+ 30
+0.0
+  0
+VERTEX
+  8
+0
+ 10
+2.0
+ 20
+0.0
+ 30
+0.0
+  0
+SEQEND
+  8
+0
+  0
+POLYLINE
+  8
+0
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+   100
+1002
+}
+  0
+VERTEX
+  8
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  0
+VERTEX
+  8
+0
+ 10
+0.0
+ 20
+2.0
+ 30
+0.0
+  0
+VERTEX
+  8
+0
+ 10
+0.8
+ 20
+2.0
+ 30
+0.0
+  0
+SEQEND
+  8
+0
+  0
+ENDBLK
+  8
+0
+  0
+BLOCK
+  8
+0
+  2
+BORDER1
+ 70
+    64
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+BORDER1
+  0
+POLYLINE
+  8
+BORDER
+ 62
+     5
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+     0
+1002
+}
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+0.0
+ 20
+0.55
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+0.5
+ 20
+0.55
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+0.5
+ 20
+0.1
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+1.4
+ 20
+0.1
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+1.4
+ 20
+1.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+2.5
+ 20
+1.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+2.5
+ 20
+0.55
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+2.9
+ 20
+0.55
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+2.9
+ 20
+0.45
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+2.4
+ 20
+0.45
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+2.4
+ 20
+0.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+1.5
+ 20
+0.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+1.5
+ 20
+0.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+0.4
+ 20
+0.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+0.4
+ 20
+0.45
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+0.0
+ 20
+0.45
+ 30
+0.0
+  0
+SEQEND
+  8
+BORDER
+ 62
+     5
+  0
+POLYLINE
+  8
+BORDER
+ 62
+     5
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+   100
+1002
+}
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+0.0
+ 20
+1.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+1.0
+ 20
+1.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+1.0
+ 20
+0.55
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+1.4
+ 20
+0.55
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+1.4
+ 20
+0.45
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+0.9
+ 20
+0.45
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+0.9
+ 20
+0.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+0.0
+ 20
+0.9
+ 30
+0.0
+  0
+SEQEND
+  8
+BORDER
+ 62
+     5
+  0
+POLYLINE
+  8
+BORDER
+ 62
+     5
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+   100
+1002
+}
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+1.5
+ 20
+0.55
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+2.0
+ 20
+0.55
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+2.0
+ 20
+0.1
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+2.9
+ 20
+0.1
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+2.9
+ 20
+1.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+3.0
+ 20
+1.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+3.0
+ 20
+0.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+1.9
+ 20
+0.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+1.9
+ 20
+0.45
+ 30
+0.0
+  0
+VERTEX
+  8
+BORDER
+ 62
+     5
+ 10
+1.5
+ 20
+0.45
+ 30
+0.0
+  0
+SEQEND
+  8
+BORDER
+ 62
+     5
+  0
+ENDBLK
+  8
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+VIEWPORT
+  8
+0
+ 67
+     1
+ 68
+    -1
+ 10
+20.012107
+ 20
+14.5
+ 30
+0.0
+ 40
+40.024213
+ 41
+29.0
+ 69
+     1
+1001
+ACAD
+1000
+MVIEW
+1002
+{
+1070
+    16
+1010
+0.0
+1020
+0.0
+1030
+0.0
+1010
+0.0
+1020
+0.0
+1030
+1.0
+1040
+0.0
+1040
+29.0
+1040
+20.012107
+1040
+14.5
+1040
+50.0
+1040
+0.0
+1040
+0.0
+1070
+     0
+1070
+   100
+1070
+     1
+1070
+     0
+1070
+     1
+1070
+     0
+1070
+     0
+1070
+     0
+1040
+0.0
+1040
+0.0
+1040
+0.0
+1040
+1.0
+1040
+1.0
+1040
+0.0
+1040
+0.0
+1070
+     0
+1002
+{
+1002
+}
+1002
+}
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+    10
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+0.5
+ 20
+0.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+39.5
+ 20
+0.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+39.5
+ 20
+28.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+0.5
+ 20
+28.5
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+BACKGROUND
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+     3
+1002
+}
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+10.0
+ 20
+16.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+10.0
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+9.8
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+9.7
+ 20
+18.3
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+9.8
+ 20
+18.3
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+9.8
+ 20
+18.6
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+9.6
+ 20
+18.6
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+9.6
+ 20
+22.6
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+9.8
+ 20
+22.6
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+9.8
+ 20
+22.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+9.6
+ 20
+22.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+9.6
+ 20
+23.7
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+10.0
+ 20
+23.7
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+10.0
+ 20
+24.1
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+9.6
+ 20
+24.1
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+9.6
+ 20
+24.5
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+5.5
+ 20
+24.5
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+5.5
+ 20
+24.1
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+5.0
+ 20
+24.1
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+5.0
+ 20
+23.7
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+5.5
+ 20
+23.7
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+5.5
+ 20
+22.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+5.2
+ 20
+22.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+5.2
+ 20
+22.6
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+5.5
+ 20
+22.6
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+5.5
+ 20
+18.6
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+5.2
+ 20
+18.6
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+5.2
+ 20
+18.3
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+5.3
+ 20
+18.3
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+5.2
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+5.0
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+5.0
+ 20
+16.0
+ 30
+0.0
+  0
+SEQEND
+  8
+BACKGROUND
+  0
+POLYLINE
+  8
+BACKGROUND
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+     3
+1002
+}
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+11.0
+ 20
+8.5
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+11.0
+ 20
+13.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+4.0
+ 20
+13.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+4.0
+ 20
+8.5
+ 30
+0.0
+  0
+SEQEND
+  8
+BACKGROUND
+  0
+POLYLINE
+  8
+BACKGROUND
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+     3
+1002
+}
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+9.3
+ 20
+2.4
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+9.3
+ 20
+3.5
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+9.9
+ 20
+3.5
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+9.9
+ 20
+7.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+11.0
+ 20
+7.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+11.0
+ 20
+7.5
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+4.0
+ 20
+7.5
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+4.0
+ 20
+7.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+5.1
+ 20
+7.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+5.1
+ 20
+3.5
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+5.7
+ 20
+3.5
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+5.7
+ 20
+2.4
+ 30
+0.0
+  0
+SEQEND
+  8
+BACKGROUND
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.9
+ 20
+4.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+6.6
+ 20
+4.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+7.0
+ 20
+5.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.9
+ 20
+5.7
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.9
+ 20
+3.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+7.0
+ 20
+4.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.9
+ 20
+4.6
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.9
+ 20
+9.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+7.15
+ 20
+9.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+6.25
+ 20
+10.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.9
+ 20
+10.6
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+6.8
+ 20
+6.25
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+6.8
+ 20
+6.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.9
+ 20
+6.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.9
+ 20
+5.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+6.6
+ 20
+5.7
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+6.95
+ 20
+10.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+6.491655
+ 20
+11.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.9
+ 20
+11.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.9
+ 20
+10.6
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+6.8
+ 20
+11.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.9
+ 20
+12.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.9
+ 20
+11.3
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.3
+ 20
+3.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.3
+ 20
+2.4
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+10.1
+ 20
+3.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+10.1
+ 20
+3.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+12.35
+ 20
+5.95
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+13.019159
+ 20
+7.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+11.0
+ 20
+7.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+11.0
+ 20
+7.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.9
+ 20
+7.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.9
+ 20
+3.5
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+11.0
+ 20
+10.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.9
+ 20
+12.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.9
+ 20
+8.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+11.0
+ 20
+8.5
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+11.5
+ 20
+10.4
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+11.5
+ 20
+12.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+11.0
+ 20
+13.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+11.0
+ 20
+8.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+13.4
+ 20
+8.5
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.3
+ 20
+9.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.3
+ 20
+8.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.9
+ 20
+8.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.9
+ 20
+8.6
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.707143
+ 20
+18.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.7
+ 20
+18.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.3
+ 20
+18.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.293333
+ 20
+18.206667
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.3
+ 20
+18.2
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+6.4
+ 20
+20.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+6.4
+ 20
+19.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+7.1
+ 20
+19.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+7.1
+ 20
+20.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+7.7
+ 20
+21.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+8.52
+ 20
+21.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+8.1
+ 20
+21.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+7.0
+ 20
+21.7
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.5
+ 20
+22.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.5
+ 20
+22.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.6
+ 20
+22.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.6
+ 20
+22.6
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.6
+ 20
+23.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.6
+ 20
+23.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.5
+ 20
+23.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.5
+ 20
+23.2
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.5
+ 20
+23.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.5
+ 20
+23.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.0
+ 20
+23.7
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.3
+ 20
+18.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.2
+ 20
+18.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.293333
+ 20
+18.206667
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.5
+ 20
+22.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.5
+ 20
+22.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.2
+ 20
+22.6
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.6
+ 20
+18.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.8
+ 20
+18.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.8
+ 20
+18.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.7
+ 20
+18.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.8
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+10.0
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+10.0
+ 20
+16.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+10.7
+ 20
+16.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+10.7
+ 20
+16.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+10.540382
+ 20
+16.359618
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+10.448074
+ 20
+17.651926
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+10.5
+ 20
+17.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+10.5
+ 20
+17.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+10.3
+ 20
+18.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+10.3
+ 20
+21.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+10.9
+ 20
+21.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+10.9
+ 20
+22.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+10.3
+ 20
+22.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+11.1
+ 20
+22.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+11.1
+ 20
+23.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+10.0
+ 20
+24.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+10.0
+ 20
+23.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.6
+ 20
+23.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.6
+ 20
+22.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.8
+ 20
+22.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.8
+ 20
+22.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.6
+ 20
+22.6
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+10.0
+ 20
+24.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.6
+ 20
+24.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+9.6
+ 20
+24.1
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+BACKGROUND
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+     3
+1002
+}
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.4
+ 20
+16.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.4
+ 20
+16.3
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.1
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.0
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.0
+ 20
+21.3
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.1
+ 20
+21.3
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.1
+ 20
+21.6
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.0
+ 20
+21.6
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.15
+ 20
+22.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.2
+ 20
+22.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.2
+ 20
+22.3
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.0
+ 20
+22.3
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.0
+ 20
+23.2
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.2
+ 20
+23.2
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.2
+ 20
+23.5
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.0
+ 20
+23.5
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.0
+ 20
+24.3
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.2
+ 20
+24.3
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.2
+ 20
+24.5
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.3
+ 20
+24.5
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.3
+ 20
+24.6
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.496823
+ 20
+24.948225
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.583879
+ 20
+24.899019
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+18.682291
+ 20
+25.073132
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+16.0
+ 20
+26.589209
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+13.317709
+ 20
+25.073132
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+13.416121
+ 20
+24.899019
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+13.503177
+ 20
+24.948225
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+13.7
+ 20
+24.6
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+13.7
+ 20
+24.5
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+13.8
+ 20
+24.5
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+13.8
+ 20
+24.3
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+14.0
+ 20
+24.3
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+14.0
+ 20
+23.5
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+13.8
+ 20
+23.5
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+13.8
+ 20
+23.2
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+14.0
+ 20
+23.2
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+14.0
+ 20
+22.3
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+13.8
+ 20
+22.3
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+13.8
+ 20
+22.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+13.85
+ 20
+22.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+14.0
+ 20
+21.6
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+13.9
+ 20
+21.6
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+13.9
+ 20
+21.3
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+14.0
+ 20
+21.3
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+14.0
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+13.9
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+13.6
+ 20
+16.3
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+13.6
+ 20
+16.0
+ 30
+0.0
+  0
+SEQEND
+  8
+BACKGROUND
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.0
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.1
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.4
+ 20
+16.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.4
+ 20
+16.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.8
+ 20
+16.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.8
+ 20
+20.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.0
+ 20
+20.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.0
+ 20
+20.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.9
+ 20
+20.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.1
+ 20
+21.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.2
+ 20
+21.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.2
+ 20
+21.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.8
+ 20
+21.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.8
+ 20
+22.4
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.1
+ 20
+22.4
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.1
+ 20
+22.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.8
+ 20
+23.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.8
+ 20
+23.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.1
+ 20
+23.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.1
+ 20
+24.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.2
+ 20
+24.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.2
+ 20
+24.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.4
+ 20
+24.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.477711
+ 20
+24.277711
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.682291
+ 20
+25.073132
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.583879
+ 20
+24.899019
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.496823
+ 20
+24.948225
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.47222
+ 20
+24.904697
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.3
+ 20
+24.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.3
+ 20
+24.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.2
+ 20
+24.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.2
+ 20
+24.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.0
+ 20
+24.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.0
+ 20
+23.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.2
+ 20
+23.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.2
+ 20
+23.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.0
+ 20
+23.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.0
+ 20
+23.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.0
+ 20
+22.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.2
+ 20
+22.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.2
+ 20
+22.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.15
+ 20
+22.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.12
+ 20
+21.92
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.0
+ 20
+21.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.1
+ 20
+21.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.1
+ 20
+21.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.0
+ 20
+21.3
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.1
+ 20
+17.4
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.6
+ 20
+17.4
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.6
+ 20
+20.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.8
+ 20
+20.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.8
+ 20
+20.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.7
+ 20
+20.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.9
+ 20
+21.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+16.0
+ 20
+21.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+16.0
+ 20
+21.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.8
+ 20
+21.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+16.825
+ 20
+21.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+16.75
+ 20
+22.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+16.7
+ 20
+22.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+16.7
+ 20
+22.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.3
+ 20
+22.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.3
+ 20
+22.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.25
+ 20
+22.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.22
+ 20
+21.92
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.1
+ 20
+21.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.2
+ 20
+21.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.2
+ 20
+21.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.1
+ 20
+21.3
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+16.9
+ 20
+21.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+16.8
+ 20
+21.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+16.9
+ 20
+21.2
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+16.75
+ 20
+22.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+16.78
+ 20
+21.92
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.12
+ 20
+21.92
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.15
+ 20
+22.0
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.0
+ 20
+23.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.0
+ 20
+23.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.0
+ 20
+23.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.0
+ 20
+23.2
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.0
+ 20
+21.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.0
+ 20
+21.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+13.9
+ 20
+21.3
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.0
+ 20
+21.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.0
+ 20
+21.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.1
+ 20
+21.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.1
+ 20
+21.3
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+13.85
+ 20
+22.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+13.88
+ 20
+21.92
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.22
+ 20
+21.92
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.25
+ 20
+22.0
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+13.88
+ 20
+21.92
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+13.85
+ 20
+22.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+13.8
+ 20
+22.0
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+13.8
+ 20
+23.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.0
+ 20
+23.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.0
+ 20
+23.2
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+16.9
+ 20
+21.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+16.9
+ 20
+21.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.0
+ 20
+21.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.0
+ 20
+21.3
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+13.503177
+ 20
+24.948225
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+13.552383
+ 20
+24.861169
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+16.050807
+ 20
+26.273322
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.47222
+ 20
+24.904697
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.496823
+ 20
+24.948225
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+16.0
+ 20
+26.359473
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.0
+ 20
+24.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.0
+ 20
+24.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.0
+ 20
+24.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.0
+ 20
+24.3
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.512914
+ 20
+24.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.91937
+ 20
+24.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+16.101614
+ 20
+25.268225
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+17.283858
+ 20
+24.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+17.487086
+ 20
+24.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+16.0
+ 20
+25.440527
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+13.903228
+ 20
+24.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.106457
+ 20
+24.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+16.050807
+ 20
+25.698981
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+17.995157
+ 20
+24.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.096772
+ 20
+24.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+16.0
+ 20
+25.785132
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.0
+ 20
+24.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.0
+ 20
+24.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+13.8
+ 20
+24.3
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+BACKGROUND
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+     3
+1002
+}
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+26.7
+ 20
+22.5
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+26.7
+ 20
+22.2
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+26.7
+ 20
+21.7
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+26.4
+ 20
+21.7
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+26.4
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+26.5
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+26.5
+ 20
+16.8
+ 30
+0.0
+ 42
+-0.414214
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+26.8
+ 20
+16.5
+ 30
+0.0
+ 42
+0.414214
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+27.1
+ 20
+16.2
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+27.1
+ 20
+16.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+20.9
+ 20
+16.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+20.9
+ 20
+16.2
+ 30
+0.0
+ 42
+0.414214
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+21.2
+ 20
+16.5
+ 30
+0.0
+ 42
+-0.414214
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+21.5
+ 20
+16.8
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+21.5
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+21.6
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+21.6
+ 20
+21.7
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+21.3
+ 20
+21.7
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+21.3
+ 20
+22.2
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+21.3
+ 20
+22.5
+ 30
+0.0
+ 42
+-1.0
+  0
+SEQEND
+  8
+BACKGROUND
+  0
+POLYLINE
+  8
+BACKGROUND
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+    10
+1002
+}
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+22.7
+ 20
+22.2
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+23.1
+ 20
+22.2
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+23.1
+ 20
+21.7
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+22.8
+ 20
+21.7
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+22.8
+ 20
+18.4
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+25.2
+ 20
+18.4
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+25.2
+ 20
+21.7
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+24.9
+ 20
+21.7
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+24.9
+ 20
+22.2
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+25.3
+ 20
+22.2
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+25.3
+ 20
+22.5
+ 30
+0.0
+ 42
+1.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+22.7
+ 20
+22.5
+ 30
+0.0
+  0
+SEQEND
+  8
+BACKGROUND
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.4
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.5
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.5
+ 20
+16.8
+ 30
+0.0
+ 42
+-0.414214
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.8
+ 20
+16.5
+ 30
+0.0
+ 42
+0.414214
+  0
+VERTEX
+  8
+SHADOW
+ 10
+27.1
+ 20
+16.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+27.1
+ 20
+16.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+27.3
+ 20
+16.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+27.2
+ 20
+16.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+27.2
+ 20
+16.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+27.1
+ 20
+16.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+27.1
+ 20
+21.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+27.4
+ 20
+21.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+27.4
+ 20
+21.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+27.4
+ 20
+21.8
+ 30
+0.0
+ 42
+0.198912
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.609188
+ 20
+23.709188
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.909188
+ 20
+24.409188
+ 30
+0.0
+ 42
+-0.198912
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.7
+ 20
+22.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.7
+ 20
+22.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.7
+ 20
+21.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.4
+ 20
+21.7
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.974755
+ 20
+23.799755
+ 30
+0.0
+ 42
+-0.226139
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.682027
+ 20
+23.582027
+ 30
+0.0
+ 42
+0.748418
+  0
+VERTEX
+  8
+SHADOW
+ 10
+22.0
+ 20
+22.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+22.0
+ 20
+22.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+22.7
+ 20
+22.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+22.7
+ 20
+22.5
+ 30
+0.0
+ 42
+-0.408537
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.5
+ 20
+21.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.8
+ 20
+21.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.8
+ 20
+21.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.1
+ 20
+22.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.1
+ 20
+21.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+22.8
+ 20
+21.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+22.8
+ 20
+18.4
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.5
+ 20
+18.4
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+22.7
+ 20
+22.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+22.7
+ 20
+22.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.103852
+ 20
+22.2
+ 30
+0.0
+ 42
+-0.565899
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.097218
+ 20
+23.197218
+ 30
+0.0
+ 42
+0.750592
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+22.4
+ 20
+18.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+22.7
+ 20
+17.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.9
+ 20
+17.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.9
+ 20
+18.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.6
+ 20
+18.4
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.6
+ 20
+18.1
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.6
+ 20
+21.4
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.6
+ 20
+21.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.3
+ 20
+21.7
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+22.8
+ 20
+21.4
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+22.8
+ 20
+21.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.6
+ 20
+21.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.6
+ 20
+21.4
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.2
+ 20
+21.4
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.2
+ 20
+21.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+24.9
+ 20
+21.7
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.4
+ 20
+21.4
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.4
+ 20
+21.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.2
+ 20
+21.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.2
+ 20
+21.4
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+BACKGROUND
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+     3
+1002
+}
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+25.3
+ 20
+5.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+25.3
+ 20
+6.4
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+25.4
+ 20
+6.4
+ 30
+0.0
+ 42
+-0.414214
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+25.9
+ 20
+6.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+25.9
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+26.5
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+26.5
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+26.8
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+26.8
+ 20
+8.2
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+26.9
+ 20
+8.2
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+26.9
+ 20
+8.3
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+27.254368
+ 20
+8.572807
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+27.254368
+ 20
+8.572807
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+27.341553
+ 20
+8.752803
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+20.5
+ 20
+12.066681
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+13.658447
+ 20
+8.752803
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+13.745632
+ 20
+8.572807
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+13.745632
+ 20
+8.572807
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+14.1
+ 20
+8.3
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+14.1
+ 20
+8.2
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+14.2
+ 20
+8.2
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+14.2
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+14.5
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+14.5
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+15.1
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+15.1
+ 20
+6.9
+ 30
+0.0
+ 42
+-0.414214
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+15.6
+ 20
+6.4
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+15.7
+ 20
+6.4
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+15.7
+ 20
+5.0
+ 30
+0.0
+  0
+SEQEND
+  8
+BACKGROUND
+  0
+POLYLINE
+  8
+BACKGROUND
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+     3
+1002
+}
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+35.4
+ 20
+5.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+35.4
+ 20
+5.6
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+35.0
+ 20
+5.6
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+35.0
+ 20
+12.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+29.0
+ 20
+12.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+29.0
+ 20
+5.6
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+28.6
+ 20
+5.6
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+28.6
+ 20
+5.0
+ 30
+0.0
+  0
+SEQEND
+  8
+BACKGROUND
+  0
+LINE
+  8
+0
+ 10
+27.1
+ 20
+16.2
+ 30
+0.0
+ 11
+27.1
+ 21
+16.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+26.7
+ 20
+21.7
+ 30
+0.0
+ 11
+26.7
+ 21
+22.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+26.0
+ 20
+22.5
+ 30
+0.0
+ 11
+26.0
+ 21
+22.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+25.3
+ 20
+22.5
+ 30
+0.0
+ 11
+25.3
+ 21
+22.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+26.7
+ 20
+22.5
+ 30
+0.0
+ 11
+26.7
+ 21
+22.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+24.9
+ 20
+21.7
+ 30
+0.0
+ 11
+24.9
+ 21
+22.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+24.9
+ 20
+22.2
+ 30
+0.0
+ 11
+26.7
+ 21
+22.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+24.9
+ 20
+21.7
+ 30
+0.0
+ 11
+26.7
+ 21
+21.7
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+23.1
+ 20
+21.7
+ 30
+0.0
+ 11
+23.1
+ 21
+22.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+22.7
+ 20
+22.5
+ 30
+0.0
+ 11
+22.7
+ 21
+22.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+21.3
+ 20
+21.7
+ 30
+0.0
+ 11
+21.3
+ 21
+22.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+21.3
+ 20
+22.5
+ 30
+0.0
+ 11
+21.3
+ 21
+22.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+22.0
+ 20
+22.5
+ 30
+0.0
+ 11
+22.0
+ 21
+22.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+21.3
+ 20
+22.2
+ 30
+0.0
+ 11
+23.1
+ 21
+22.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+21.3
+ 20
+21.7
+ 30
+0.0
+ 11
+23.1
+ 21
+21.7
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+25.6
+ 20
+18.1
+ 30
+0.0
+ 11
+25.6
+ 21
+18.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+26.5
+ 20
+16.9
+ 30
+0.0
+ 11
+26.5
+ 21
+16.8
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+22.4
+ 20
+18.1
+ 30
+0.0
+ 11
+22.4
+ 21
+18.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+21.5
+ 20
+16.9
+ 30
+0.0
+ 11
+21.5
+ 21
+16.8
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+20.9
+ 20
+16.2
+ 30
+0.0
+ 11
+20.9
+ 21
+16.0
+ 31
+0.0
+  0
+ARC
+  8
+0
+ 10
+20.9
+ 20
+16.5
+ 30
+0.0
+ 40
+0.3
+ 50
+270.0
+ 51
+0.0
+  0
+ARC
+  8
+0
+ 10
+21.5
+ 20
+16.5
+ 30
+0.0
+ 40
+0.3
+ 50
+90.0
+ 51
+180.0
+  0
+LINE
+  8
+0
+ 10
+21.5
+ 20
+16.8
+ 30
+0.0
+ 11
+26.5
+ 21
+16.8
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+21.5
+ 20
+16.9
+ 30
+0.0
+ 11
+26.5
+ 21
+16.9
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+22.4
+ 20
+18.4
+ 30
+0.0
+ 11
+25.6
+ 21
+18.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+22.4
+ 20
+18.1
+ 30
+0.0
+ 11
+25.6
+ 21
+18.1
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+26.4
+ 20
+16.9
+ 30
+0.0
+ 11
+26.4
+ 21
+21.7
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+22.8
+ 20
+18.4
+ 30
+0.0
+ 11
+22.8
+ 21
+21.7
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+21.6
+ 20
+16.9
+ 30
+0.0
+ 11
+21.6
+ 21
+21.7
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+25.2
+ 20
+18.4
+ 30
+0.0
+ 11
+25.2
+ 21
+21.7
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+20.9
+ 20
+16.2
+ 30
+0.0
+ 11
+27.1
+ 21
+16.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+20.9
+ 20
+16.0
+ 30
+0.0
+ 11
+27.1
+ 21
+16.0
+ 31
+0.0
+  0
+ARC
+  8
+0
+ 10
+27.1
+ 20
+16.5
+ 30
+0.0
+ 40
+0.3
+ 50
+180.0
+ 51
+270.0
+  0
+ARC
+  8
+0
+ 10
+26.5
+ 20
+16.5
+ 30
+0.0
+ 40
+0.3
+ 50
+0.0
+ 51
+90.0
+  0
+ARC
+  8
+0
+ 10
+24.0
+ 20
+22.5
+ 30
+0.0
+ 40
+2.7
+ 50
+0.0
+ 51
+180.0
+  0
+ARC
+  8
+0
+ 10
+24.0
+ 20
+22.5
+ 30
+0.0
+ 40
+2.0
+ 50
+0.0
+ 51
+180.0
+  0
+ARC
+  8
+0
+ 10
+24.0
+ 20
+22.5
+ 30
+0.0
+ 40
+1.3
+ 50
+0.0
+ 51
+180.0
+  0
+LINE
+  8
+0
+ 10
+18.682291
+ 20
+25.073132
+ 30
+0.0
+ 11
+18.583879
+ 21
+24.899019
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+18.2
+ 20
+24.3
+ 30
+0.0
+ 11
+18.2
+ 21
+24.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+18.3
+ 20
+24.5
+ 30
+0.0
+ 11
+18.3
+ 21
+24.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+18.496823
+ 20
+24.948225
+ 30
+0.0
+ 11
+18.3
+ 21
+24.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.8
+ 20
+24.3
+ 30
+0.0
+ 11
+13.8
+ 21
+24.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+16.0
+ 20
+25.785132
+ 30
+0.0
+ 11
+13.903228
+ 21
+24.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+16.0
+ 20
+25.440527
+ 30
+0.0
+ 11
+14.512914
+ 21
+24.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+16.0
+ 20
+26.589209
+ 30
+0.0
+ 11
+18.682291
+ 21
+25.073132
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+16.0
+ 20
+25.785132
+ 30
+0.0
+ 11
+18.096772
+ 21
+24.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+16.0
+ 20
+25.440527
+ 30
+0.0
+ 11
+17.487086
+ 21
+24.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.8
+ 20
+24.3
+ 30
+0.0
+ 11
+18.2
+ 21
+24.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+16.0
+ 20
+26.359473
+ 30
+0.0
+ 11
+18.583879
+ 21
+24.899019
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.317709
+ 20
+25.073132
+ 30
+0.0
+ 11
+13.416121
+ 21
+24.899019
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.7
+ 20
+24.5
+ 30
+0.0
+ 11
+13.7
+ 21
+24.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.503177
+ 20
+24.948225
+ 30
+0.0
+ 11
+13.7
+ 21
+24.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+16.0
+ 20
+26.589209
+ 30
+0.0
+ 11
+13.317709
+ 21
+25.073132
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+16.0
+ 20
+26.359473
+ 30
+0.0
+ 11
+13.416121
+ 21
+24.899019
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.7
+ 20
+24.6
+ 30
+0.0
+ 11
+18.3
+ 21
+24.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.7
+ 20
+24.5
+ 30
+0.0
+ 11
+18.3
+ 21
+24.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+18.2
+ 20
+23.2
+ 30
+0.0
+ 11
+18.2
+ 21
+23.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+18.2
+ 20
+22.0
+ 30
+0.0
+ 11
+18.2
+ 21
+22.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+18.1
+ 20
+21.3
+ 30
+0.0
+ 11
+18.1
+ 21
+21.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+18.0
+ 20
+21.6
+ 30
+0.0
+ 11
+18.15
+ 21
+22.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+18.0
+ 20
+22.3
+ 30
+0.0
+ 11
+18.0
+ 21
+23.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+16.7
+ 20
+22.0
+ 30
+0.0
+ 11
+16.7
+ 21
+22.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+16.8
+ 20
+21.3
+ 30
+0.0
+ 11
+16.8
+ 21
+21.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.8
+ 20
+23.2
+ 30
+0.0
+ 11
+13.8
+ 21
+23.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+15.3
+ 20
+22.0
+ 30
+0.0
+ 11
+15.3
+ 21
+22.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+15.2
+ 20
+21.3
+ 30
+0.0
+ 11
+15.2
+ 21
+21.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+15.1
+ 20
+21.6
+ 30
+0.0
+ 11
+15.25
+ 21
+22.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.8
+ 20
+22.0
+ 30
+0.0
+ 11
+13.8
+ 21
+22.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.9
+ 20
+21.3
+ 30
+0.0
+ 11
+13.9
+ 21
+21.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+14.0
+ 20
+21.6
+ 30
+0.0
+ 11
+13.85
+ 21
+22.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.9
+ 20
+21.3
+ 30
+0.0
+ 11
+15.2
+ 21
+21.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.9
+ 20
+21.6
+ 30
+0.0
+ 11
+15.2
+ 21
+21.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.8
+ 20
+22.0
+ 30
+0.0
+ 11
+15.3
+ 21
+22.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+14.0
+ 20
+22.3
+ 30
+0.0
+ 11
+14.0
+ 21
+23.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+16.7
+ 20
+22.0
+ 30
+0.0
+ 11
+18.2
+ 21
+22.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+16.9
+ 20
+21.6
+ 30
+0.0
+ 11
+16.75
+ 21
+22.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+16.8
+ 20
+21.3
+ 30
+0.0
+ 11
+18.1
+ 21
+21.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+16.8
+ 20
+21.6
+ 30
+0.0
+ 11
+18.1
+ 21
+21.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+16.7
+ 20
+22.0
+ 30
+0.0
+ 11
+18.2
+ 21
+22.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.8
+ 20
+22.3
+ 30
+0.0
+ 11
+18.2
+ 21
+22.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.8
+ 20
+23.2
+ 30
+0.0
+ 11
+18.2
+ 21
+23.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.8
+ 20
+23.5
+ 30
+0.0
+ 11
+18.2
+ 21
+23.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+18.4
+ 20
+16.0
+ 30
+0.0
+ 11
+18.4
+ 21
+16.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+18.1
+ 20
+16.9
+ 30
+0.0
+ 11
+18.4
+ 21
+16.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+15.1
+ 20
+17.4
+ 30
+0.0
+ 11
+16.9
+ 21
+17.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.9
+ 20
+16.9
+ 30
+0.0
+ 11
+18.1
+ 21
+16.9
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+14.0
+ 20
+16.9
+ 30
+0.0
+ 11
+14.0
+ 21
+21.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+16.9
+ 20
+17.4
+ 30
+0.0
+ 11
+16.9
+ 21
+21.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+15.1
+ 20
+17.4
+ 30
+0.0
+ 11
+15.1
+ 21
+21.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+18.0
+ 20
+16.9
+ 30
+0.0
+ 11
+18.0
+ 21
+21.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.6
+ 20
+16.0
+ 30
+0.0
+ 11
+13.6
+ 21
+16.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.9
+ 20
+16.9
+ 30
+0.0
+ 11
+13.6
+ 21
+16.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.6
+ 20
+16.0
+ 30
+0.0
+ 11
+18.4
+ 21
+16.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.6
+ 20
+16.3
+ 30
+0.0
+ 11
+18.4
+ 21
+16.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+14.0
+ 20
+23.5
+ 30
+0.0
+ 11
+14.0
+ 21
+24.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+18.0
+ 20
+23.5
+ 30
+0.0
+ 11
+18.0
+ 21
+24.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+10.0
+ 20
+23.7
+ 30
+0.0
+ 11
+10.0
+ 21
+24.1
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+9.6
+ 20
+24.5
+ 30
+0.0
+ 11
+9.6
+ 21
+24.1
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+9.8
+ 20
+22.6
+ 30
+0.0
+ 11
+9.8
+ 21
+22.9
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+8.7
+ 20
+19.1
+ 30
+0.0
+ 11
+8.7
+ 21
+20.7
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+8.7
+ 20
+20.7
+ 30
+0.0
+ 11
+8.1
+ 21
+21.7
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+9.8
+ 20
+18.3
+ 30
+0.0
+ 11
+9.8
+ 21
+18.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+9.7
+ 20
+18.3
+ 30
+0.0
+ 11
+9.8
+ 21
+16.9
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+10.0
+ 20
+16.9
+ 30
+0.0
+ 11
+10.0
+ 21
+16.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+9.6
+ 20
+18.6
+ 30
+0.0
+ 11
+9.6
+ 21
+22.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+9.6
+ 20
+22.9
+ 30
+0.0
+ 11
+9.6
+ 21
+23.7
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.5
+ 20
+24.1
+ 30
+0.0
+ 11
+5.5
+ 21
+24.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.0
+ 20
+24.1
+ 30
+0.0
+ 11
+5.0
+ 21
+23.7
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.2
+ 20
+22.9
+ 30
+0.0
+ 11
+5.2
+ 21
+22.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+6.4
+ 20
+19.1
+ 30
+0.0
+ 11
+6.4
+ 21
+20.7
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+6.4
+ 20
+20.7
+ 30
+0.0
+ 11
+7.0
+ 21
+21.7
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.2
+ 20
+18.6
+ 30
+0.0
+ 11
+5.2
+ 21
+18.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.3
+ 20
+18.3
+ 30
+0.0
+ 11
+5.2
+ 21
+16.9
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.0
+ 20
+16.0
+ 30
+0.0
+ 11
+5.0
+ 21
+16.9
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.5
+ 20
+18.6
+ 30
+0.0
+ 11
+5.5
+ 21
+22.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.5
+ 20
+22.9
+ 30
+0.0
+ 11
+5.5
+ 21
+23.7
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.2
+ 20
+22.6
+ 30
+0.0
+ 11
+9.8
+ 21
+22.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+9.8
+ 20
+22.9
+ 30
+0.0
+ 11
+5.2
+ 21
+22.9
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.0
+ 20
+23.7
+ 30
+0.0
+ 11
+10.0
+ 21
+23.7
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+10.0
+ 20
+24.1
+ 30
+0.0
+ 11
+5.0
+ 21
+24.1
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.5
+ 20
+24.5
+ 30
+0.0
+ 11
+9.6
+ 21
+24.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.0
+ 20
+16.9
+ 30
+0.0
+ 11
+10.0
+ 21
+16.9
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+9.8
+ 20
+18.6
+ 30
+0.0
+ 11
+5.2
+ 21
+18.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+6.4
+ 20
+19.1
+ 30
+0.0
+ 11
+8.7
+ 21
+19.1
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+7.0
+ 20
+21.7
+ 30
+0.0
+ 11
+8.1
+ 21
+21.7
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.2
+ 20
+18.3
+ 30
+0.0
+ 11
+9.8
+ 21
+18.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.0
+ 20
+16.0
+ 30
+0.0
+ 11
+10.0
+ 21
+16.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+9.1
+ 20
+10.95
+ 30
+0.0
+ 11
+9.9
+ 21
+10.95
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+11.0
+ 20
+7.0
+ 30
+0.0
+ 11
+11.0
+ 21
+7.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+9.3
+ 20
+9.2
+ 30
+0.0
+ 11
+9.3
+ 21
+8.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+9.1
+ 20
+5.5
+ 30
+0.0
+ 11
+9.9
+ 21
+5.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+9.9
+ 20
+12.0
+ 30
+0.0
+ 11
+9.9
+ 21
+8.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+11.0
+ 20
+13.0
+ 30
+0.0
+ 11
+11.0
+ 21
+8.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+9.1
+ 20
+12.0
+ 30
+0.0
+ 11
+9.1
+ 21
+9.9
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+9.3
+ 20
+3.5
+ 30
+0.0
+ 11
+9.3
+ 21
+2.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+9.9
+ 20
+7.0
+ 30
+0.0
+ 11
+9.9
+ 21
+3.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+9.1
+ 20
+6.8
+ 30
+0.0
+ 11
+9.1
+ 21
+3.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.1
+ 20
+10.95
+ 30
+0.0
+ 11
+5.9
+ 21
+10.95
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.7
+ 20
+9.2
+ 30
+0.0
+ 11
+5.7
+ 21
+8.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.1
+ 20
+5.5
+ 30
+0.0
+ 11
+5.9
+ 21
+5.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+4.0
+ 20
+7.0
+ 30
+0.0
+ 11
+4.0
+ 21
+7.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.9
+ 20
+12.0
+ 30
+0.0
+ 11
+5.9
+ 21
+9.9
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+4.0
+ 20
+13.0
+ 30
+0.0
+ 11
+4.0
+ 21
+8.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.1
+ 20
+12.0
+ 30
+0.0
+ 11
+5.1
+ 21
+8.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.7
+ 20
+3.5
+ 30
+0.0
+ 11
+5.7
+ 21
+2.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.9
+ 20
+6.8
+ 30
+0.0
+ 11
+5.9
+ 21
+3.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.1
+ 20
+7.0
+ 30
+0.0
+ 11
+5.1
+ 21
+3.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+4.0
+ 20
+7.0
+ 30
+0.0
+ 11
+11.0
+ 21
+7.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.1
+ 20
+3.5
+ 30
+0.0
+ 11
+9.9
+ 21
+3.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.9
+ 20
+6.8
+ 30
+0.0
+ 11
+9.1
+ 21
+6.8
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.9
+ 20
+5.7
+ 30
+0.0
+ 11
+9.1
+ 21
+5.7
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.9
+ 20
+4.6
+ 30
+0.0
+ 11
+9.1
+ 21
+4.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.9
+ 20
+11.3
+ 30
+0.0
+ 11
+9.1
+ 21
+11.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.9
+ 20
+10.6
+ 30
+0.0
+ 11
+9.1
+ 21
+10.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.9
+ 20
+9.9
+ 30
+0.0
+ 11
+9.1
+ 21
+9.9
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+4.0
+ 20
+8.5
+ 30
+0.0
+ 11
+11.0
+ 21
+8.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+4.0
+ 20
+13.0
+ 30
+0.0
+ 11
+11.0
+ 21
+13.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.1
+ 20
+12.0
+ 30
+0.0
+ 11
+9.9
+ 21
+12.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.7
+ 20
+9.2
+ 30
+0.0
+ 11
+9.3
+ 21
+9.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+4.0
+ 20
+7.5
+ 30
+0.0
+ 11
+11.0
+ 21
+7.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+5.7
+ 20
+2.4
+ 30
+0.0
+ 11
+9.3
+ 21
+2.4
+ 31
+0.0
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+27.341553
+ 20
+8.752803
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+29.0
+ 20
+7.094356
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+29.0
+ 20
+6.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+28.5
+ 20
+6.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+28.5
+ 20
+6.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+28.3
+ 20
+6.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+28.3
+ 20
+6.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+27.0
+ 20
+6.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+27.0
+ 20
+5.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.2
+ 20
+5.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.8
+ 20
+6.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.4
+ 20
+6.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.4
+ 20
+5.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.3
+ 20
+5.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.3
+ 20
+6.4
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.4
+ 20
+6.4
+ 30
+0.0
+ 42
+-0.414214
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.9
+ 20
+6.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.9
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.5
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.5
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.8
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.8
+ 20
+8.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.9
+ 20
+8.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.9
+ 20
+8.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+27.254368
+ 20
+8.572807
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    20
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+13.745632
+ 20
+8.572807
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+20.5
+ 20
+11.844454
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+27.254368
+ 20
+8.572807
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+27.165776
+ 20
+8.504605
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+20.614698
+ 20
+11.677784
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+13.922816
+ 20
+8.436403
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.329395
+ 20
+8.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+20.5
+ 20
+11.288887
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.670605
+ 20
+8.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.555907
+ 20
+8.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+20.614698
+ 20
+11.177773
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.673489
+ 20
+8.3
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.017582
+ 20
+8.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+17.9
+ 20
+9.696171
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+17.9
+ 20
+9.473944
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+17.1
+ 20
+9.086444
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+17.1
+ 20
+8.723928
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+17.9
+ 20
+9.117578
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+17.9
+ 20
+9.696171
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.9
+ 20
+10.664921
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.9
+ 20
+10.442694
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.1
+ 20
+10.055194
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.1
+ 20
+9.708055
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.9
+ 20
+10.101705
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.9
+ 20
+10.664921
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+20.5
+ 20
+10.955546
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.9
+ 20
+10.277421
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.9
+ 20
+10.166308
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.1
+ 20
+10.553808
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.1
+ 20
+10.101705
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.9
+ 20
+9.708055
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.9
+ 20
+10.277421
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.9
+ 20
+9.308671
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.9
+ 20
+9.197558
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.1
+ 20
+9.585058
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.1
+ 20
+9.117578
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.9
+ 20
+8.723928
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.9
+ 20
+9.308671
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.982418
+ 20
+8.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+24.182418
+ 20
+8.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.1
+ 20
+8.824296
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.1
+ 20
+8.508055
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+22.3
+ 20
+8.901705
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.698611
+ 20
+9.503094
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.3
+ 20
+9.696171
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+20.634321
+ 20
+9.373733
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.104255
+ 20
+8.903799
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+20.3
+ 20
+8.508055
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.8259
+ 20
+8.982154
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.417582
+ 20
+8.3
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.2
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.5
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.5
+ 20
+7.5
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.5
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.1
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.1
+ 20
+6.9
+ 30
+0.0
+ 42
+-0.414214
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.6
+ 20
+6.4
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.7
+ 20
+6.4
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.7
+ 20
+6.0
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.7
+ 20
+6.4
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.3
+ 20
+6.4
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.3
+ 20
+6.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.7
+ 20
+6.3
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.5
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.9
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.9
+ 20
+7.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.1
+ 20
+7.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.1
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.9
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.9
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+17.9
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+17.9
+ 20
+7.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+17.1
+ 20
+7.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+17.1
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+17.9
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+17.9
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.9
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.9
+ 20
+7.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.1
+ 20
+7.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.1
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.9
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.9
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.9
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.9
+ 20
+7.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.1
+ 20
+7.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.1
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.9
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.9
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.9
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.9
+ 20
+7.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.1
+ 20
+7.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.1
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.9
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.9
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.9
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.9
+ 20
+7.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.1
+ 20
+7.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.1
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.9
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.9
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.5
+ 20
+7.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+26.5
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.9
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.9
+ 20
+6.9
+ 30
+0.0
+ 42
+0.414214
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.410102
+ 20
+6.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+24.6
+ 20
+6.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.0
+ 20
+6.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+24.2
+ 20
+6.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.8
+ 20
+6.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+22.6
+ 20
+6.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+23.0
+ 20
+6.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+22.2
+ 20
+6.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.8
+ 20
+6.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+20.6
+ 20
+6.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+21.0
+ 20
+6.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+20.2
+ 20
+6.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.8
+ 20
+6.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.6
+ 20
+6.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+19.0
+ 20
+6.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+18.2
+ 20
+6.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+17.8
+ 20
+6.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+16.6
+ 20
+6.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+17.0
+ 20
+6.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+16.2
+ 20
+6.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.8
+ 20
+6.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.589898
+ 20
+6.5
+ 30
+0.0
+ 42
+0.414214
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.1
+ 20
+6.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.1
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.8
+ 20
+7.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+14.5
+ 20
+7.5
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+LINE
+  8
+0
+ 10
+26.9
+ 20
+8.3
+ 30
+0.0
+ 11
+27.254368
+ 21
+8.572807
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+27.254368
+ 20
+8.572807
+ 30
+0.0
+ 11
+27.341553
+ 21
+8.752803
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+13.745632
+ 20
+8.572807
+ 30
+0.0
+ 11
+13.658447
+ 21
+8.752803
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+14.1
+ 20
+8.3
+ 30
+0.0
+ 11
+13.745632
+ 21
+8.572807
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+20.5
+ 20
+11.844454
+ 30
+0.0
+ 11
+13.745632
+ 21
+8.572807
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+27.254368
+ 20
+8.572807
+ 30
+0.0
+ 11
+20.5
+ 21
+11.844454
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+27.341553
+ 20
+8.752803
+ 30
+0.0
+ 11
+20.5
+ 21
+12.066681
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+20.5
+ 20
+12.066681
+ 30
+0.0
+ 11
+13.658447
+ 21
+8.752803
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+20.5
+ 20
+10.955546
+ 30
+0.0
+ 11
+25.982418
+ 21
+8.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+21.1
+ 20
+10.101705
+ 30
+0.0
+ 11
+21.1
+ 21
+10.664921
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+23.1
+ 20
+9.117578
+ 30
+0.0
+ 11
+23.1
+ 21
+9.696171
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+20.5
+ 20
+10.396943
+ 30
+0.0
+ 11
+24.76153
+ 21
+8.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+23.9
+ 20
+8.723928
+ 30
+0.0
+ 11
+23.9
+ 21
+9.308671
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+21.9
+ 20
+9.708055
+ 30
+0.0
+ 11
+21.9
+ 21
+10.277421
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+20.5
+ 20
+10.955546
+ 30
+0.0
+ 11
+15.017582
+ 21
+8.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+14.1
+ 20
+8.2
+ 30
+0.0
+ 11
+14.1
+ 21
+8.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+26.9
+ 20
+8.2
+ 30
+0.0
+ 11
+26.9
+ 21
+8.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+26.9
+ 20
+8.2
+ 30
+0.0
+ 11
+14.1
+ 21
+8.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+15.1
+ 20
+6.9
+ 30
+0.0
+ 11
+25.9
+ 21
+6.9
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+20.5
+ 20
+10.396943
+ 30
+0.0
+ 11
+16.23847
+ 21
+8.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+17.9
+ 20
+9.117578
+ 30
+0.0
+ 11
+17.9
+ 21
+9.696171
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+17.1
+ 20
+8.723928
+ 30
+0.0
+ 11
+17.1
+ 21
+9.308671
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+19.9
+ 20
+10.101705
+ 30
+0.0
+ 11
+19.9
+ 21
+10.664921
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+19.1
+ 20
+9.708055
+ 30
+0.0
+ 11
+19.1
+ 21
+10.277421
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+15.1
+ 20
+6.9
+ 30
+0.0
+ 11
+15.1
+ 21
+7.2
+ 31
+0.0
+  0
+ARC
+  8
+0
+ 10
+15.1
+ 20
+6.4
+ 30
+0.0
+ 40
+0.5
+ 50
+0.0
+ 51
+90.0
+  0
+LINE
+  8
+0
+ 10
+25.9
+ 20
+6.9
+ 30
+0.0
+ 11
+25.9
+ 21
+7.2
+ 31
+0.0
+  0
+ARC
+  8
+0
+ 10
+25.9
+ 20
+6.4
+ 30
+0.0
+ 40
+0.5
+ 50
+90.0
+ 51
+180.0
+  0
+LINE
+  8
+0
+ 10
+25.4
+ 20
+6.4
+ 30
+0.0
+ 11
+15.6
+ 21
+6.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+25.9
+ 20
+7.2
+ 30
+0.0
+ 11
+25.9
+ 21
+7.8
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+25.1
+ 20
+7.2
+ 30
+0.0
+ 11
+25.1
+ 21
+7.8
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+23.9
+ 20
+7.2
+ 30
+0.0
+ 11
+23.9
+ 21
+7.8
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+23.1
+ 20
+7.2
+ 30
+0.0
+ 11
+23.1
+ 21
+7.8
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+21.9
+ 20
+7.2
+ 30
+0.0
+ 11
+21.9
+ 21
+7.8
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+21.1
+ 20
+7.2
+ 30
+0.0
+ 11
+21.1
+ 21
+7.8
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+19.9
+ 20
+7.2
+ 30
+0.0
+ 11
+19.9
+ 21
+7.8
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+19.1
+ 20
+7.2
+ 30
+0.0
+ 11
+19.1
+ 21
+7.8
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+17.9
+ 20
+7.2
+ 30
+0.0
+ 11
+17.9
+ 21
+7.8
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+17.1
+ 20
+7.2
+ 30
+0.0
+ 11
+17.1
+ 21
+7.8
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+15.9
+ 20
+7.2
+ 30
+0.0
+ 11
+15.9
+ 21
+7.8
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+15.1
+ 20
+7.2
+ 30
+0.0
+ 11
+15.1
+ 21
+7.8
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+26.5
+ 20
+7.2
+ 30
+0.0
+ 11
+14.5
+ 21
+7.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+14.5
+ 20
+7.2
+ 30
+0.0
+ 11
+14.5
+ 21
+7.8
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+26.5
+ 20
+7.2
+ 30
+0.0
+ 11
+26.5
+ 21
+7.8
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+20.5
+ 20
+11.4
+ 30
+0.0
+ 11
+14.1
+ 21
+8.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+26.9
+ 20
+8.3
+ 30
+0.0
+ 11
+14.1
+ 21
+8.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+26.8
+ 20
+7.8
+ 30
+0.0
+ 11
+14.2
+ 21
+7.8
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+14.2
+ 20
+7.8
+ 30
+0.0
+ 11
+14.2
+ 21
+8.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+26.8
+ 20
+7.8
+ 30
+0.0
+ 11
+26.8
+ 21
+8.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+15.7
+ 20
+5.0
+ 30
+0.0
+ 11
+15.7
+ 21
+6.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+25.3
+ 20
+5.0
+ 30
+0.0
+ 11
+25.3
+ 21
+6.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+25.3
+ 20
+5.0
+ 30
+0.0
+ 11
+15.7
+ 21
+5.0
+ 31
+0.0
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+   129
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    10
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.75
+ 20
+7.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.85
+ 20
+7.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.85
+ 20
+9.719419
+ 30
+0.0
+ 42
+0.044334
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.75
+ 20
+9.828933
+ 30
+0.0
+ 70
+     2
+ 50
+141.340192
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    20
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.95
+ 20
+7.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.95
+ 20
+9.549035
+ 30
+0.0
+ 42
+0.020372
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.927757
+ 20
+9.596649
+ 30
+0.0
+ 42
+0.04344
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.85
+ 20
+9.719419
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.85
+ 20
+7.0
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+31.0
+ 20
+9.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+29.0
+ 20
+11.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.0
+ 20
+11.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.0
+ 20
+8.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.3
+ 20
+8.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.3
+ 20
+6.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.0
+ 20
+6.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.0
+ 20
+5.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.8
+ 20
+5.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.8
+ 20
+6.0
+ 30
+0.0
+ 42
+-0.152216
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.588748
+ 20
+6.065837
+ 30
+0.0
+ 42
+-0.106943
+ 50
+300.963757
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.375736
+ 20
+6.292893
+ 30
+0.0
+ 42
+-0.074343
+ 70
+     2
+ 50
+300.963757
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.249038
+ 20
+6.599369
+ 30
+0.0
+ 42
+-0.060974
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.2
+ 20
+7.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.95
+ 20
+7.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.95
+ 20
+9.549035
+ 30
+0.0
+ 42
+0.020372
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.927757
+ 20
+9.596649
+ 30
+0.0
+ 42
+0.087943
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.75
+ 20
+9.828933
+ 30
+0.0
+ 42
+0.016858
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.707107
+ 20
+9.865685
+ 30
+0.0
+ 42
+0.088923
+ 70
+     2
+ 50
+141.340192
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.392023
+ 20
+10.036739
+ 30
+0.0
+ 42
+0.080167
+ 50
+141.340192
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.0
+ 20
+10.1
+ 30
+0.0
+ 42
+0.080167
+  0
+VERTEX
+  8
+SHADOW
+ 10
+31.607977
+ 20
+10.036739
+ 30
+0.0
+ 42
+0.088923
+  0
+VERTEX
+  8
+SHADOW
+ 10
+31.292893
+ 20
+9.865685
+ 30
+0.0
+ 42
+0.104957
+ 70
+     2
+ 50
+218.659808
+  0
+VERTEX
+  8
+SHADOW
+ 10
+31.072243
+ 20
+9.596649
+ 30
+0.0
+ 42
+0.120011
+ 50
+218.659808
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.0
+ 20
+6.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+36.2
+ 20
+5.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.4
+ 20
+5.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.4
+ 20
+5.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.0
+ 20
+5.6
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.0
+ 20
+12.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+38.0
+ 20
+9.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+38.0
+ 20
+8.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.0
+ 20
+8.1
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+     5
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.75
+ 20
+9.828933
+ 30
+0.0
+ 42
+0.016858
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.707107
+ 20
+9.865685
+ 30
+0.0
+ 42
+0.060166
+ 70
+     2
+ 50
+141.340192
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.5
+ 20
+9.993965
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.5
+ 20
+7.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.75
+ 20
+7.0
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+LINE
+  8
+0
+ 10
+33.0
+ 20
+11.3
+ 30
+0.0
+ 11
+33.0
+ 21
+7.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+31.0
+ 20
+11.3
+ 30
+0.0
+ 11
+31.0
+ 21
+7.0
+ 31
+0.0
+  0
+POLYLINE
+  8
+0
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  0
+VERTEX
+  8
+0
+ 10
+29.8
+ 20
+7.0
+ 30
+0.0
+ 42
+-0.060974
+  0
+VERTEX
+  8
+0
+ 10
+29.750962
+ 20
+6.599369
+ 30
+0.0
+ 42
+-0.074343
+  0
+VERTEX
+  8
+0
+ 10
+29.624264
+ 20
+6.292893
+ 30
+0.0
+ 42
+-0.106943
+ 70
+     2
+ 50
+300.963757
+  0
+VERTEX
+  8
+0
+ 10
+29.411252
+ 20
+6.065837
+ 30
+0.0
+ 42
+-0.152216
+  0
+VERTEX
+  8
+0
+ 10
+29.2
+ 20
+6.0
+ 30
+0.0
+ 42
+-0.152216
+  0
+SEQEND
+  8
+0
+  0
+POLYLINE
+  8
+0
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  0
+VERTEX
+  8
+0
+ 10
+34.2
+ 20
+7.0
+ 30
+0.0
+ 42
+0.060974
+  0
+VERTEX
+  8
+0
+ 10
+34.249038
+ 20
+6.599369
+ 30
+0.0
+ 42
+0.074343
+  0
+VERTEX
+  8
+0
+ 10
+34.375736
+ 20
+6.292893
+ 30
+0.0
+ 42
+0.106943
+ 70
+     2
+ 50
+300.963757
+  0
+VERTEX
+  8
+0
+ 10
+34.588748
+ 20
+6.065837
+ 30
+0.0
+ 42
+0.152216
+ 50
+300.963757
+  0
+VERTEX
+  8
+0
+ 10
+34.8
+ 20
+6.0
+ 30
+0.0
+ 42
+0.152216
+  0
+SEQEND
+  8
+0
+  0
+LINE
+  8
+0
+ 10
+34.8
+ 20
+6.0
+ 30
+0.0
+ 11
+34.8
+ 21
+5.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+29.2
+ 20
+6.0
+ 30
+0.0
+ 11
+29.2
+ 21
+5.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+35.4
+ 20
+5.6
+ 30
+0.0
+ 11
+35.4
+ 21
+5.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+28.6
+ 20
+5.6
+ 30
+0.0
+ 11
+28.6
+ 21
+5.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+29.0
+ 20
+11.3
+ 30
+0.0
+ 11
+35.0
+ 21
+11.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+29.8
+ 20
+7.0
+ 30
+0.0
+ 11
+34.2
+ 21
+7.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+29.2
+ 20
+6.0
+ 30
+0.0
+ 11
+34.8
+ 21
+6.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+28.6
+ 20
+5.6
+ 30
+0.0
+ 11
+35.4
+ 21
+5.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+28.6
+ 20
+5.0
+ 30
+0.0
+ 11
+35.4
+ 21
+5.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+29.0
+ 20
+12.0
+ 30
+0.0
+ 11
+29.0
+ 21
+5.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+35.0
+ 20
+12.0
+ 30
+0.0
+ 11
+35.0
+ 21
+5.6
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+29.0
+ 20
+12.0
+ 30
+0.0
+ 11
+35.0
+ 21
+12.0
+ 31
+0.0
+  0
+POLYLINE
+  8
+BACKGROUND
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+     3
+1002
+}
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+34.7
+ 20
+16.0
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+34.7
+ 20
+16.3
+ 30
+0.0
+ 42
+-0.375011
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+34.2
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+34.0
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+34.0
+ 20
+23.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+35.0
+ 20
+23.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+35.0
+ 20
+24.2
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+32.0
+ 20
+25.4
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+29.0
+ 20
+24.2
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+29.0
+ 20
+23.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+30.0
+ 20
+23.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+30.0
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+29.8
+ 20
+16.9
+ 30
+0.0
+ 42
+-0.375011
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+29.3
+ 20
+16.3
+ 30
+0.0
+  0
+VERTEX
+  8
+BACKGROUND
+ 10
+29.3
+ 20
+16.0
+ 30
+0.0
+  0
+SEQEND
+  8
+BACKGROUND
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+31.6
+ 20
+19.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+31.7
+ 20
+19.9
+ 30
+0.0
+ 42
+0.085164
+  0
+VERTEX
+  8
+SHADOW
+ 10
+31.717157
+ 20
+19.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+31.7
+ 20
+19.8
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.256155
+ 20
+21.256155
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.341153
+ 20
+21.178452
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.382843
+ 20
+21.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.3
+ 20
+21.1
+ 30
+0.0
+ 42
+0.137725
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.256155
+ 20
+21.256155
+ 30
+0.0
+ 42
+-1.030007
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.15
+ 20
+20.65
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.4
+ 20
+20.4
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.4
+ 20
+21.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.5
+ 20
+21.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.5
+ 20
+20.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+33.2
+ 20
+19.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+33.2
+ 20
+19.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+33.1
+ 20
+19.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+33.1
+ 20
+19.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.4
+ 20
+19.8
+ 30
+0.0
+ 42
+-0.757894
+  0
+VERTEX
+  8
+SHADOW
+ 10
+31.843845
+ 20
+19.643845
+ 30
+0.0
+ 42
+0.585331
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.3
+ 20
+19.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+31.85
+ 20
+20.35
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.15
+ 20
+20.35
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+30.0
+ 20
+23.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+30.0
+ 20
+23.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+30.6
+ 20
+22.94
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+30.6
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+30.9
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+30.9
+ 20
+17.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+31.2
+ 20
+17.5
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+31.2
+ 20
+21.6
+ 30
+0.0
+ 42
+-0.200768
+  0
+VERTEX
+  8
+SHADOW
+ 10
+31.527753
+ 20
+22.383348
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.0
+ 20
+22.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+33.081665
+ 20
+22.1
+ 30
+0.0
+ 42
+0.072383
+  0
+VERTEX
+  8
+SHADOW
+ 10
+32.979796
+ 20
+22.4
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+33.4
+ 20
+22.4
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+33.4
+ 20
+22.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.0
+ 20
+22.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.0
+ 20
+23.9
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+29.0
+ 20
+23.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+30.0
+ 20
+23.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+30.0
+ 20
+22.9
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.934443
+ 20
+24.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.0
+ 20
+24.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.0
+ 20
+23.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.934443
+ 20
+23.9
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    30
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.740636
+ 20
+24.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.934443
+ 20
+24.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.934443
+ 20
+23.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.740636
+ 20
+23.9
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    20
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.427051
+ 20
+24.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.740636
+ 20
+24.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.740636
+ 20
+23.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.427051
+ 20
+23.9
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    10
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.0
+ 20
+24.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.427051
+ 20
+24.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.427051
+ 20
+23.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.0
+ 20
+23.9
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+     5
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+33.5
+ 20
+24.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.0
+ 20
+24.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.0
+ 20
+23.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+33.5
+ 20
+23.9
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.0
+ 20
+24.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+36.6
+ 20
+22.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+36.6
+ 20
+22.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.9
+ 20
+22.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.9
+ 20
+16.2
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.1
+ 20
+16.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.7
+ 20
+16.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.7
+ 20
+16.3
+ 30
+0.0
+ 42
+-0.375011
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.2
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.0
+ 20
+16.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+34.0
+ 20
+23.9
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.0
+ 20
+23.9
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+LINE
+  8
+0
+ 10
+29.065557
+ 20
+24.2
+ 30
+0.0
+ 11
+32.0
+ 21
+25.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+29.259364
+ 20
+24.2
+ 30
+0.0
+ 11
+32.0
+ 21
+25.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+29.572949
+ 20
+24.2
+ 30
+0.0
+ 11
+32.0
+ 21
+25.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+29.992608
+ 20
+24.2
+ 30
+0.0
+ 11
+32.0
+ 21
+25.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+30.5
+ 20
+24.2
+ 30
+0.0
+ 11
+32.0
+ 21
+25.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+31.072949
+ 20
+24.2
+ 30
+0.0
+ 11
+32.0
+ 21
+25.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+31.686415
+ 20
+24.2
+ 30
+0.0
+ 11
+32.0
+ 21
+25.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+32.313585
+ 20
+24.2
+ 30
+0.0
+ 11
+32.0
+ 21
+25.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+32.927051
+ 20
+24.2
+ 30
+0.0
+ 11
+32.0
+ 21
+25.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+33.5
+ 20
+24.2
+ 30
+0.0
+ 11
+32.0
+ 21
+25.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+34.007392
+ 20
+24.2
+ 30
+0.0
+ 11
+32.0
+ 21
+25.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+34.427051
+ 20
+24.2
+ 30
+0.0
+ 11
+32.0
+ 21
+25.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+34.740636
+ 20
+24.2
+ 30
+0.0
+ 11
+32.0
+ 21
+25.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+34.934443
+ 20
+24.2
+ 30
+0.0
+ 11
+32.0
+ 21
+25.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+31.85
+ 20
+20.35
+ 30
+0.0
+ 11
+32.15
+ 21
+20.35
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+31.85
+ 20
+20.65
+ 30
+0.0
+ 11
+32.15
+ 21
+20.65
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+31.85
+ 20
+20.35
+ 30
+0.0
+ 11
+31.85
+ 21
+20.65
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+32.15
+ 20
+20.35
+ 30
+0.0
+ 11
+32.15
+ 21
+20.65
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+32.3
+ 20
+21.1
+ 30
+0.0
+ 11
+32.4
+ 21
+21.1
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+32.3
+ 20
+19.9
+ 30
+0.0
+ 11
+32.4
+ 21
+19.9
+ 31
+0.0
+  0
+ARC
+  8
+0
+ 10
+32.0
+ 20
+19.9
+ 30
+0.0
+ 40
+0.3
+ 50
+180.0
+ 51
+0.0
+  0
+ARC
+  8
+0
+ 10
+32.0
+ 20
+21.1
+ 30
+0.0
+ 40
+0.3
+ 50
+0.0
+ 51
+180.0
+  0
+LINE
+  8
+0
+ 10
+31.6
+ 20
+19.9
+ 30
+0.0
+ 11
+31.7
+ 21
+19.9
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+31.6
+ 20
+21.1
+ 30
+0.0
+ 11
+31.7
+ 21
+21.1
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+31.6
+ 20
+19.9
+ 30
+0.0
+ 11
+31.6
+ 21
+21.1
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+32.4
+ 20
+19.9
+ 30
+0.0
+ 11
+32.4
+ 21
+21.1
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+30.6
+ 20
+17.5
+ 30
+0.0
+ 11
+33.4
+ 21
+17.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+30.6
+ 20
+23.3
+ 30
+0.0
+ 11
+33.4
+ 21
+23.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+32.0
+ 20
+25.4
+ 30
+0.0
+ 11
+29.0
+ 21
+24.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+35.0
+ 20
+24.2
+ 30
+0.0
+ 11
+32.0
+ 21
+25.4
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+29.0
+ 20
+23.9
+ 30
+0.0
+ 11
+29.0
+ 21
+24.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+35.0
+ 20
+23.9
+ 30
+0.0
+ 11
+35.0
+ 21
+24.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+29.0
+ 20
+24.2
+ 30
+0.0
+ 11
+35.0
+ 21
+24.2
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+29.0
+ 20
+23.9
+ 30
+0.0
+ 11
+35.0
+ 21
+23.9
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+33.4
+ 20
+16.9
+ 30
+0.0
+ 11
+33.4
+ 21
+23.9
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+30.6
+ 20
+16.9
+ 30
+0.0
+ 11
+30.6
+ 21
+23.9
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+34.7
+ 20
+16.3
+ 30
+0.0
+ 11
+34.7
+ 21
+16.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+29.3
+ 20
+16.3
+ 30
+0.0
+ 11
+29.3
+ 21
+16.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+29.8
+ 20
+16.9
+ 30
+0.0
+ 11
+34.2
+ 21
+16.9
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+29.3
+ 20
+16.3
+ 30
+0.0
+ 11
+34.7
+ 21
+16.3
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+29.3
+ 20
+16.0
+ 30
+0.0
+ 11
+34.7
+ 21
+16.0
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+30.0
+ 20
+16.9
+ 30
+0.0
+ 11
+30.0
+ 21
+23.9
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+34.0
+ 20
+16.9
+ 30
+0.0
+ 11
+34.0
+ 21
+23.9
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+33.1
+ 20
+21.9
+ 30
+0.0
+ 11
+33.1
+ 21
+17.5
+ 31
+0.0
+  0
+LINE
+  8
+0
+ 10
+30.9
+ 20
+21.9
+ 30
+0.0
+ 11
+30.9
+ 21
+17.5
+ 31
+0.0
+  0
+ARC
+  8
+0
+ 10
+34.793736
+ 20
+16.886447
+ 30
+0.0
+ 40
+0.593891
+ 50
+178.692342
+ 51
+260.918801
+  0
+ARC
+  8
+0
+ 10
+29.206264
+ 20
+16.886447
+ 30
+0.0
+ 40
+0.593891
+ 50
+279.081199
+ 51
+1.307658
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+     3
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+30.9
+ 20
+22.76
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+31.156527
+ 20
+22.606084
+ 30
+0.0
+ 42
+0.176026
+  0
+VERTEX
+  8
+SHADOW
+ 10
+30.9
+ 20
+21.9
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+ARC
+  8
+0
+ 10
+32.0
+ 20
+21.9
+ 30
+0.0
+ 40
+1.1
+ 50
+0.0
+ 51
+180.0
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+     3
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+36.2
+ 20
+16.4
+ 30
+0.0
+ 42
+-0.326875
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.6
+ 20
+15.8
+ 30
+0.0
+ 42
+-0.038405
+  0
+VERTEX
+  8
+SHADOW
+ 10
+33.0
+ 20
+15.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+7.8
+ 20
+15.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+7.3
+ 20
+15.6
+ 30
+0.0
+ 42
+0.11832
+  0
+VERTEX
+  8
+SHADOW
+ 10
+4.8
+ 20
+15.0
+ 30
+0.0
+ 42
+0.198071
+  0
+VERTEX
+  8
+SHADOW
+ 10
+4.2
+ 20
+14.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.4
+ 20
+14.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+4.771429
+ 20
+13.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.506958
+ 20
+13.0
+ 30
+0.0
+ 42
+-0.083079
+  0
+VERTEX
+  8
+SHADOW
+ 10
+7.3
+ 20
+13.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+7.8
+ 20
+13.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+33.0
+ 20
+13.3
+ 30
+0.0
+ 42
+0.038405
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.6
+ 20
+13.5
+ 30
+0.0
+ 42
+0.326875
+  0
+VERTEX
+  8
+SHADOW
+ 10
+36.2
+ 20
+14.1
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.2
+ 20
+14.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+36.2
+ 20
+16.3
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+4.90788
+ 20
+14.18202
+ 30
+0.0
+ 42
+0.090648
+  0
+VERTEX
+  8
+SHADOW
+ 10
+4.7
+ 20
+13.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.182609
+ 20
+13.719565
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.4
+ 20
+14.1
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+     1
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+Grayscale
+1000
+Grayscale
+1070
+     0
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.7
+ 20
+4.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.3
+ 20
+4.7
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+25.3
+ 20
+2.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+15.7
+ 20
+2.3
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+TEXT
+  8
+0
+ 10
+15.8
+ 20
+4.0
+ 30
+0.0
+ 40
+0.675
+  1
+Drawn with AutoCAD Release 12 
+  7
+EURO
+  0
+TEXT
+  8
+0
+ 10
+15.9
+ 20
+3.1
+ 30
+0.0
+ 40
+0.675
+  1
+Using Bpoly and Psfill commands
+  7
+EURO
+  0
+TEXT
+  8
+0
+ 10
+9.03
+ 20
+13.919
+ 30
+0.0
+ 40
+2.0
+  1
+PostScript Grayscale Images
+  7
+EURO
+ 72
+     4
+ 11
+20.5
+ 21
+14.4
+ 31
+0.0
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.5
+ 20
+13.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+11.0
+ 20
+13.0
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+11.2
+ 20
+12.8
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+33.5
+ 20
+12.8
+ 30
+0.0
+ 42
+0.038405
+  0
+VERTEX
+  8
+SHADOW
+ 10
+36.1
+ 20
+13.0
+ 30
+0.0
+ 42
+0.326875
+  0
+VERTEX
+  8
+SHADOW
+ 10
+36.7
+ 20
+13.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+36.130633
+ 20
+13.884684
+ 30
+0.0
+ 42
+-0.241398
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.6
+ 20
+13.5
+ 30
+0.0
+ 42
+-0.038405
+  0
+VERTEX
+  8
+SHADOW
+ 10
+33.0
+ 20
+13.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+7.8
+ 20
+13.3
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+7.3
+ 20
+13.3
+ 30
+0.0
+ 42
+0.083079
+  0
+VERTEX
+  8
+SHADOW
+ 10
+5.506958
+ 20
+13.0
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+POLYLINE
+  8
+SHADOW
+ 66
+     1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+1001
+AUTOCAD_POSTSCRIPT_FIGURE
+1002
+{
+1000
+PSFILL
+1000
+*Grayscale
+1000
+Grayscale
+1070
+    50
+1002
+}
+  0
+VERTEX
+  8
+SHADOW
+ 10
+36.7
+ 20
+15.9
+ 30
+0.0
+ 42
+-0.326875
+  0
+VERTEX
+  8
+SHADOW
+ 10
+36.1
+ 20
+15.3
+ 30
+0.0
+ 42
+-0.007893
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.568413
+ 20
+15.226303
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.2
+ 20
+14.6
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+35.813636
+ 20
+14.293182
+ 30
+0.0
+  0
+VERTEX
+  8
+SHADOW
+ 10
+36.7
+ 20
+15.8
+ 30
+0.0
+  0
+SEQEND
+  8
+SHADOW
+  0
+CIRCLE
+  8
+CIRCLE
+ 62
+     2
+ 10
+1.637754
+ 20
+27.519475
+ 30
+0.0
+ 40
+2.393806
+  0
+CIRCLE
+  8
+CIRCLE
+ 62
+     2
+ 10
+1.566225
+ 20
+27.567141
+ 30
+0.0
+ 40
+1.910825
+  0
+CIRCLE
+  8
+CIRCLE
+ 62
+     2
+ 10
+1.518538
+ 20
+27.733972
+ 30
+0.0
+ 40
+1.359045
+  0
+ARC
+  8
+ARC
+ 62
+     6
+ 10
+22.028257
+ 20
+27.939089
+ 30
+0.0
+ 40
+2.068576
+ 50
+310.897569
+ 51
+207.150117
+  0
+ARC
+  8
+ARC
+ 62
+     6
+ 10
+27.23813
+ 20
+26.520326
+ 30
+0.0
+ 40
+1.443689
+ 50
+189.576048
+ 51
+136.204983
+  0
+ENDSEC
+  0
+EOF

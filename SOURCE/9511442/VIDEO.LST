@@ -1,0 +1,118 @@
+VIDEO.LST: 9/5/93
+
+- How to use video drivers
+- Video cards and which drivers to use
+- Finding which driver to use with the Fresnel viewer
+
+
+LIST OF VIDEO MODES AVAILABLE
+------------------------------
+
+(+) means some registers are changed from BIOS standard mode
+Y mode is a varient of X mode, which is a varient of 256-color mode
+
+ description      colorset    resolution  BIOS mode
+-----------------------------------------------
+ Std. 256 color   Std. colors  320x200    Y (13+)
+ Std. 16 color    Monochrome   320x200    0D
+ Fresnel B&W      Monochrome   640x200    0E+
+ Fresnel Paradise Std. colors  640x200    SVGA <settable>
+ Fresnel ATI      Std. colors  640x200    SVGA <settable>
+ Fresnel Tweaked  Std. colors  320x200    Y (13+)
+ Fresnel Tweaked  Std. colors  360x200    Y (13+)
+ Fresnel Tweaked  Std. colors  392x200    Y (13+)
+
+
+LIST OF DRIVERS
+----------------
+
+320x200 standard display:
+
+320x200, 256 color standard mode:
+  vd256.rvd
+320x200, 16 color, monochrome palette:
+  vd16.rvd
+
+Use in configuration file:
+  videodev vd256.rvd       # 256-color 320x200 VGA Y-mode
+  videodev vd16.rvd        # 16-color 320x200 monochrome
+
+
+Fresnel viewer (half-height) modes:
+
+640x200, 16 color, monochrome palette:
+  vd12.rvd
+
+Use in configuration file:
+  videodev vd12.rvd           # 16-color 640x200
+
+640x200, 256 color, can be configured for many SVGA cards.
+  vds256.rvd  <configuration>
+
+Use in configuration file:
+  videodev vds256.rvd 025E    # Paradise 256-color 640x200 VGA Y-mode
+  videodev vds256.rvd 1261    # ATI 256-color 640x200 VGA Y-mode
+
+  <configuration> is a 4-digit hexadecimal number, in the form:
+
+ dvmm
+
+ where:
+ mm is the hexidecimal video mode to use:
+    look up the code for the 640x400 256 color mode in your
+    SVGA card's manual.  Not all SVGA cards have this mode,
+    and not all can use this driver.
+ v  sets the vertical position and tweaking of the mode: (vds256 only)
+    0 is at top, rest of screen unblanked <no tweaking, most compatible>
+    1 is in middle of screen, rest of screen unblanked
+    2 is at top, rest of screen blanked   <best>
+    3 is in middle of screen, rest of screen blanked
+ d  sets addressing of the CRTC: (vds256.rvd only)
+    0 uses 1:1 addressing (Paradise, most cards)
+    1 uses 2:1 addressing (ATI)
+    2 uses 4:1 addressing (???)
+
+ Try <00mm> first to see if it works.  If you see a good image but
+ it flickers, try changing d.  If you can get the top of the screen
+ stable, try changing v to 2.  If nothing works, your super VGA card
+ doesn't work with this driver.
+
+Known cards that do work:
+ All ATI cards
+ All Paradise and WD-chipset cards
+
+Cards that don't work <use a tweaked driver instead>:
+ All cards using Oak chipset
+ All cards using Tseng Labs chipset, including STB
+
+
+Various 256-color modes, tweaked.
+  vdt256.rvd  <configuration>
+
+Use in configuration file:
+  videodev vdt256.rvd 014     # 256-color 320x200 VGA Y-mode
+  videodev vdt256.rvd 015     # 256-color 360x200 VGA Y-mode
+  videodev vdt256.rvd 016     # 256-color 392x200 VGA Y-mode
+
+This driver seems to work with all cards, but the resolution is
+not as good as the SVGA cards using the vds256.rvd driver.
+The 392x200 mode may cause trouble with some monitors: try the
+360x200 driver first: if it works but the monitor goes blank or
+the picture distorts using the 392x200 driver, reset your system
+immediately, and do not use this driver.
+
+
+Color fresnel viewer modes:
+---------------------------
+
+Select the highest resolution mode you can.  Try the 640x200
+modes first, unless your card is listed as not supported or
+is not a super VGA card.
+Otherwise, the 360x200 mode will probably work with all cards, and the
+640x200 B&W mode will give maximum stereo resolution.
+THe drivers are set up for a viewing area matched for the viewer size
+on 12" to 14" monitors.  To get even more FOV, the file CFGDATA.WID
+can be used to replace the CFGDATA.DAT, and remove the bottom 2" of the
+sides of the viewer.  All at your own risk, of course.
+
+
